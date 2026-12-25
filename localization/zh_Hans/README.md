@@ -34,9 +34,12 @@
 | `localization/zh_Hans/README.md` | 本方案文档 |
 | `localization/zh_Hans/glossary.tsv` | 术语表数据源（人工/脚本编辑） |
 | `localization/zh_Hans/glossary.html` | 术语表审阅批注页（由 `glossary.tsv` 生成，自包含离线可用） |
-| `localization/zh_Hans/overrides.tsv` | 覆盖表：`msgid → 最终译文`（本地改动的唯一权威来源） |
+| `localization/zh_Hans/overrides.tsv` | 覆盖表：`msgid → 最终译文`（本地改动的唯一权威来源；当前含 1186 条待审阅提案） |
+| `localization/zh_Hans/translation_review.html` | 译文提案审阅批注页（自包含离线可用，由提案 JSON 生成） |
+| `localization/zh_Hans/reviews/` | 审阅导出归档：术语表审阅 JSON、译文优化提案 JSON（`translation-proposals-2026-12-25.json`） |
 | `localization/zh_Hans/tools/zh_overrides.py` | 覆盖表 ↔ PO 工具（`check` / `apply` / `export` / `stats`） |
 | `localization/zh_Hans/tools/build_glossary_html.py` | `glossary.tsv → glossary.html` 生成脚本 |
+| `localization/zh_Hans/tools/build_translation_review.py` | 译文提案 JSON → `translation_review.html` 生成脚本 |
 
 生成产物不入库（已在 `.gitignore`）：`src/frontend/src/locales/zh_Hans/messages.ts`、`src/backend/InvenTree/locale/zh_Hans/LC_MESSAGES/django.mo`。
 
@@ -126,6 +129,7 @@ backend	Batch	批次	修正原译“队列”
 - 只要某个 msgid 的译文需要长期保持为我们的版本，就保留一行；若上游/Crowdin 新版已改进得更好，可删除该行采用上游译文。
 - 术语表决定“术语怎么译”，覆盖表记录“具体哪些 msgid 被我们改过”；同一个术语会派生多条覆盖表记录。
 - 文件支持 `#` 开头的注释行与空行；表头固定为 `catalog	msgid	msgstr	note`。
+- 覆盖表由 `reviews/translation-proposals-*.json` 生成；逐条审阅确认后再 `apply` 写入 PO。
 
 ### 4.3 工具 `zh_overrides.py`
 
@@ -146,6 +150,9 @@ python localization/zh_Hans/tools/zh_overrides.py export --catalog both --untran
 
 # 查看前后端已译/未译统计
 python localization/zh_Hans/tools/zh_overrides.py stats
+
+# 生成译文提案审阅页（读 reviews/translation-proposals-*.json）
+python localization/zh_Hans/tools/build_translation_review.py
 ```
 
 校验规则：
@@ -245,12 +252,12 @@ git commit -m "i18n(zh_Hans): <本次修订摘要>"
 | 阶段 | 内容 | 状态 |
 |---|---|---|
 | 0 | 建分支、工具脚本、方案文档、术语表 v1、审阅 HTML | ✅ 已完成（2026-12-25） |
-| 1 | 审阅术语表：第一轮 74 项已全部审阅（62 采纳 / 4 自定义 / 1 维持 / 7 暂缓，原始导出见 `reviews/glossary-review-2026-12-25-183634.json` 与 `glossary-review-2026-12-25-184335.json`）；按意见修订并加入 1 项配套术语后生成 **v2 审阅稿 75 项**（13 项需复审、62 项沿用预填） | ⏳ v2 待用户复审 |
-| 2 | 整体翻译优化：按定稿术语表扫描两份 PO（术语相关短语、前后端不一致、误译、未翻译 410 条），生成候选 `overrides.tsv` 与译文审阅页 → 用户审阅确认 → `apply` | 待开始 |
-| 3 | 验证与提交：`msgfmt --check`、compiled artifacts、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/配送/admin） | 待开始 |
+| 1 | 审阅术语表：三轮审阅导出已归档（`reviews/glossary-review-2026-12-25-183634.json`、`...184335.json`、`...185332.json`）；术语表 v2 共 75 项已全部采纳定稿 | ✅ 已完成（2026-12-25） |
+| 2 | 整体翻译优化：按定稿术语表生成候选 `overrides.tsv` 与 `reviews/translation-proposals-2026-12-25.json`（1186 条：术语统一 503、补充未翻译 398、排版统一 180、前后端统一 74、补充翻译 31）与 `translation_review.html`；**PO 尚未修改**，待用户审阅确认 → `apply` | ⏳ 待用户审阅提案 |
+| 3 | 验证与提交：用户确认后 `apply` → `msgfmt --check`、compiled artifacts、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/配送/admin） | 待开始 |
 | 4 | 日常维护：按 §6 SOP；版本升级按 §8 SOP | 持续 |
 
-阶段 2 的产物约定：`overrides.tsv` 只包含**与上游当前译文不同、且经用户确认**的条目；审阅页会列出每条 `catalog / msgid / 旧译文 / 新译文 / 理由`，确认后再 `apply` 并提交 PO。
+阶段 2 的产物约定：`overrides.tsv` 只包含**与上游当前译文不同、且经用户确认**的条目；`translation_review.html` 列出每条 `catalog / msgid / 旧译文 / 新译文 / 类别与理由`，审阅导出后仅把确认采纳/自定义的条目落盘到 PO。
 
 ---
 
@@ -381,3 +388,4 @@ git rebase --onto <new_base> <old_base> i18n/zh-hans-local
 
 - 2026-12-25：创建分支 `i18n/zh-hans-local`（基于 `stable` 1.7.8）；建立本目录（方案、术语表 v1 74 项、审阅 HTML、覆盖表模板、`zh_overrides.py`、`build_glossary_html.py`）。
 - 2026-12-25：归档两轮术语表审阅导出（`reviews/glossary-review-2026-12-25-183634.json`、`glossary-review-2026-12-25-184335.json`）；按用户第一轮意见生成术语表 v2（75 项，新增 `change_note` 列；13 项需复审：4 项自定义/维持定稿、7 项暂缓项给出修订方案、1 项排版规范化、1 项配套新增 `Issue Order`；其余 62 项沿用上轮采纳预填）。`build_glossary_html.py` 支持 `--review` 融合上轮审阅并高亮/预填。
+- 2026-12-25：术语表 v2 审阅完成（75/75 采纳，归档 `reviews/glossary-review-2026-12-25-185332.json`）；生成整体译文优化提案 1186 条（`reviews/translation-proposals-2026-12-25.json`）、`overrides.tsv` 与 `translation_review.html`，新增 `tools/build_translation_review.py`；PO 尚未修改，待用户审阅确认。

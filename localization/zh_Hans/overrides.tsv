@@ -1,10 +1,1194 @@
-# 本地简体中文翻译覆盖表
+# 本地简体中文翻译覆盖表（由 translation-proposals-2026-12-25.json 生成，待用户审阅确认后 apply）
 # 列：catalog	msgid	msgstr	note
-#   catalog: frontend | backend | both（同一 msgid 在两个 PO 都存在时用 both）
-#   msgid:   PO 里的英文原文（区分大小写，必须与 PO 中完全一致）
+#   catalog: frontend | backend | both
+#   msgid:   PO 里的英文原文（区分大小写）
 #   msgstr:  目标中文译文；\n、\t、\\ 需转义
-#   note:    备注（不参与写入）
-# 以 # 开头的行和空行会被忽略。改完执行：
-#   python localization/zh_Hans/tools/zh_overrides.py check
-#   python localization/zh_Hans/tools/zh_overrides.py apply
+#   note:    修订类别/理由（不参与写入）
+# 以 # 开头的行和空行会被忽略。
 catalog	msgid	msgstr	note
+both	Activate Plugin	启用插件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+both	Active	启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+both	Assembly	装配件	[术语统一] 按术语表统一
+both	Available	可用	[术语统一] 按术语表统一
+both	Batch	批次	[术语统一] 按术语表统一
+both	Building	生产中	[术语统一] 按术语表统一
+both	Completed Shipments	已完成配送单	[术语统一] 按术语表统一
+both	Default Location	默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	Delete Stock Items	删除库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+both	Destination Location	目标库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	External Location	外部库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	Extra Line Items	附加行项目	[术语统一] 术语统一：Extra Line→附加行
+both	Has Project Code	有项目编号	[术语统一] 术语统一：Project Code→项目编号
+both	In Stock	有库存	[术语统一] 按术语表统一
+both	IPN	内部零件编号（IPN）	[术语统一] 按术语表统一
+both	Issued By	下达人	[术语统一] 按术语表统一
+both	Location	库位	[术语统一] 按术语表统一
+both	On Order	订购中	[术语统一] 按术语表统一
+both	Packaging	包装	[术语统一] 按术语表统一
+both	Parent Location	上级库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	Parent stock location	上级库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	Pending	待下达	[术语统一] 按术语表统一
+both	Project Code	项目编号	[术语统一] 术语统一：Project Code→项目编号
+both	Reference	编号	[术语统一] 按术语表统一
+both	Required	必填	[术语统一] 按术语表统一
+both	Responsible	负责人	[术语统一] 按术语表统一
+both	Sales Order Shipment	销售配送单	[术语统一] 按术语表统一
+both	Serial	序列号	[术语统一] 按术语表统一
+both	Shipment	配送单	[术语统一] 按术语表统一
+both	Shipments	配送单	[术语统一] 按术语表统一
+both	Shipped	已发货	[术语统一] 按术语表统一
+both	SKU	SKU	[术语统一] 按术语表统一
+both	Stale	临期	[术语统一] 按术语表统一
+both	Status	状态	[术语统一] 按术语表统一
+both	Stock Location	库位	[术语统一] 按术语表统一
+both	Stock Locations	库位	[术语统一] 按术语表统一
+both	Sublocations	子库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+both	Supplier Reference	供应商参考号	[术语统一] 按术语表统一
+both	Total Price	总价	[术语统一] 按术语表统一
+both	Unit Price	单价	[术语统一] 按术语表统一
+both	User	用户	[术语统一] 按术语表统一
+both	View	查看	[术语统一] 按术语表统一
+frontend	Action for child locations in this location	对此库位中的子库位执行的操作	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Action for stock items in this location	对此库位中的库存项执行的操作	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Activate	启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Activate selected plugin	启用所选插件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Active Build Orders	启用的生产订单	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Active Part	启用的零件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Add Extra Line Item	添加附加行项目	[术语统一] 术语统一：Extra Line→附加行
+frontend	Add Location Type	添加库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Add Price Break	新增价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+frontend	Add Project Code	添加项目编号	[术语统一] 术语统一：Project Code→项目编号
+frontend	Add project code	添加项目编号	[术语统一] 按术语表统一
+frontend	Add shipment	添加配送单	[术语统一] 按术语表统一
+frontend	Add Stock Location	添加库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Already logged in	您已经登录了	[术语统一] 按术语表统一
+frontend	Any location	任意库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Assembly IPN	装配件 IPN	[术语统一] 按术语表统一
+frontend	Assign to Shipment	分配至配送单	[术语统一] 按术语表统一
+frontend	Assign to shipment	分配至配送单	[术语统一] 按术语表统一
+frontend	Assigned to Shipment	已分配至配送单	[术语统一] 按术语表统一
+frontend	Build Item	生产项	[术语统一] 按术语表统一
+frontend	Build Items	生产项	[术语统一] 按术语表统一
+frontend	Build order must be issued before stock can be allocated	必须先下达生产订单才能分配库存	[术语统一] 按术语表统一
+frontend	Cancel Build Outputs	取消生产产出	[术语统一] 按术语表统一
+frontend	Cancel Shipment	取消配送单	[术语统一] 按术语表统一
+frontend	Cancel shipment	取消配送单	[术语统一] 按术语表统一
+frontend	Category Default Location	类别默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Check	核对	[术语统一] 按术语表统一
+frontend	Check Shipment	核对配送单	[术语统一] 按术语表统一
+frontend	Choose Location	选择库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Complete Shipment	完成配送单	[术语统一] 按术语表统一
+frontend	Completed Outputs	已完成产出	[术语统一] 按术语表统一
+frontend	Completing shipment	正在完成配送单	[术语统一] 按术语表统一
+frontend	Confirm plugin activation	确认插件启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Convert Stock Item	转换库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+frontend	Create a new project code to organize your items	创建新的项目编号来管理您的项目	[术语统一] 按术语表统一
+frontend	Create Shipment	创建配送单	[术语统一] 按术语表统一
+frontend	Customer Reference	客户参考号	[术语统一] 按术语表统一
+frontend	Deallocate all untracked stock for this build order	取消分配此生产订单的所有未跟踪库存	[术语统一] 按术语表统一
+frontend	Default location	默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Default location selected	已选择默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Delete Location Type	删除库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Delete Price Break	删除价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+frontend	Delete Project Code	删除项目编号	[术语统一] 术语统一：Project Code→项目编号
+frontend	Delete Stock Location	删除库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Designates whether this user should be treated as active. Unselect this instead of deleting accounts.	指定是否将此用户视为启用用户。取消选择此选项将不会删除账户。	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Do you want to validate the bill of materials for this assembly?	要验证此装配件的物料清单吗？	[术语统一] 按术语表统一
+frontend	Edit Location Type	编辑库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Edit Price Break	编辑价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+frontend	Edit Project Code	编辑项目编号	[术语统一] 术语统一：Project Code→项目编号
+frontend	Edit Shipment	编辑配送单	[术语统一] 按术语表统一
+frontend	Edit shipment	编辑配送单	[术语统一] 按术语表统一
+frontend	Edit Stock Location	编辑库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Error scanning stock location	库位扫描错误	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Filter	筛选	[术语统一] 按术语表统一
+frontend	Filter by assembly attribute	按装配件属性筛选	[术语统一] 按术语表统一
+frontend	Filter by location type	按库位类型筛选	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Filter by parts which are on order	按订购中的零件筛选	[术语统一] 按术语表统一
+frontend	Filter by project code	按项目编号筛选	[术语统一] 术语统一：Project Code→项目编号
+frontend	Filter by user who issued the order	按下达订单的用户筛选	[术语统一] 按术语表统一
+frontend	Groups	组	[术语统一] 按术语表统一
+frontend	Has IPN	有 IPN	[术语统一] 按术语表统一
+frontend	Has location type	有库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Inactive	停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Include stock in sublocations	包括子库位的库存	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Include Sublocations	包括子库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Include sublocations in results	在结果中包含子库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Is Active	启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Issue Order	下达订单	[术语统一] 按术语表统一
+frontend	Item location requested	已请求项目库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Item received into stock	库存项已入库	[术语统一] 按术语表统一
+frontend	Location Actions	库位操作	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Location Details	库位详细信息	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Location Type	库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Location Types	库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Marking the shipment as checked indicates that you have verified that all items included in this shipment are correct	将配送单标记为已核对，表示您已确认此配送单中的所有项目均正确。	[术语统一] 按术语表统一
+frontend	Marking the shipment as unchecked indicates that the shipment requires further verification	将配送单标记为未核对，表示该配送单需要进一步核查。	[术语统一] 按术语表统一
+frontend	Modify template file	修改模板文件	[术语统一] 按术语表统一
+frontend	Move items to parent location	移动项目到父库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Move to default location	移动到默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	No shipment	无配送单	[术语统一] 按术语表统一
+frontend	Order issued	订单已下达	[术语统一] 按术语表统一
+frontend	Parent default location	上级默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Part category default location selected	已选择零件类别默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Part is not active	零件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Password repeat	重复密码	[术语统一] 按术语表统一
+frontend	Pending Shipments	待处理配送单	[术语统一] 按术语表统一
+frontend	Please select one or more valid assemblies to replace the component.	请选择一个或多个有效的装配件来替换该组件。	[术语统一] 按术语表统一
+frontend	Plugin Inactive	插件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Plugin is active	此插件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Plugin is inactive	插件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Plugin is not active	插件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Price Break	价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+frontend	Primary Assembly	主装配件	[术语统一] 按术语表统一
+frontend	Primary assembly for comparison	用于比较的主装配件	[术语统一] 按术语表统一
+frontend	Project Codes	项目编号	[术语统一] 术语统一：Project Code→项目编号
+frontend	Received stock location selected	已选择接收库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Registration not active	注册停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Remove filter	移除筛选	[术语统一] 按术语表统一
+frontend	Return selected items into stock, to the specified location.	将选定物料退回库存至指定库位。	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Sales Order Shipments	销售配送单	[术语统一] 按术语表统一
+frontend	Scan in stock items	扫描在库库存项	[术语统一] 按术语表统一
+frontend	Scan Into Location	扫码入库至指定库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Scan Stock Location	扫描库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Scanned stock location into location	已扫描库位	[术语统一] 按术语表统一
+frontend	Secondary Assembly	次装配件	[术语统一] 按术语表统一
+frontend	Select an assembly to view Bill of Materials comparison	选择装配件以查看物料清单对比	[术语统一] 按术语表统一
+frontend	Select assembly to compare	选择要比较的装配件	[术语统一] 按术语表统一
+frontend	Select filter	选择筛选	[术语统一] 按术语表统一
+frontend	Select filter value	选择筛选值	[术语统一] 按术语表统一
+frontend	Select project code for this item	为此项选择项目编号	[术语统一] 按术语表统一
+frontend	Select the source location for the stock allocation	选择分配库存的源库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Selection Entries	选择项	[术语统一] 按术语表统一
+frontend	Selection Entry	选择项	[术语统一] 按术语表统一
+frontend	Send Shipment	发货	[术语统一] 按术语表统一
+frontend	Set Location	设置库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Set Parent Location	设置父级库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Set parent location for the selected items	为选定项目设置父级库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Ship Order	订单发货	[术语统一] 按术语表统一
+frontend	Shipment Actions	配送单操作	[术语统一] 按术语表统一
+frontend	Shipment completed successfully	配送单已成功完成	[术语统一] 按术语表统一
+frontend	Shipment created	配送单已创建	[术语统一] 按术语表统一
+frontend	Shipment Details	配送单详情	[术语统一] 按术语表统一
+frontend	Shipment marked as checked	配送单已标记为已核对	[术语统一] 按术语表统一
+frontend	Shipment marked as unchecked	配送单已标记为未核对	[术语统一] 按术语表统一
+frontend	Shipment Reference	配送单编号	[术语统一] 按术语表统一
+frontend	Show active assemblies	显示启用的装配件	[术语统一] 按术语表统一
+frontend	Show active variants	显示启用的变体	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Show allocations assigned to a shipment	显示已分配至配送单的库存分配	[术语统一] 按术语表统一
+frontend	Show build outputs currently in production	显示当前生产中的生产产出	[术语统一] 按术语表统一
+frontend	Show external locations	显示外部库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Show items allocated to a build output	显示已分配给生产产出的项目	[术语统一] 按术语表统一
+frontend	Show items in an external location	显示外部库位的项目	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Show items on order	显示订购中的项目	[术语统一] 按术语表统一
+frontend	Show items which allow variant substitution	显示允许用变体替代的项目	[术语统一] 按术语表统一
+frontend	Show items which are in production	显示生产中的项目	[术语统一] 按术语表统一
+frontend	Show items which are in stock	显示有库存的项目	[术语统一] 按术语表统一
+frontend	Show items which are stale	显示临期项目	[术语统一] 按术语表统一
+frontend	Show items which have a stocktake date	仅显示具有盘点日期的库存项	[术语统一] 按术语表统一
+frontend	Show items with stock on order	显示有订购中库存的项目	[术语统一] 按术语表统一
+frontend	Show locked assemblies	显示锁定的装配件	[术语统一] 按术语表统一
+frontend	Show orders with an assigned project code	显示已分配项目编号的订单	[术语统一] 术语统一：Project Code→项目编号
+frontend	Show pending orders	显示待下达订单	[术语统一] 按术语表统一
+frontend	Show results for installed stock items	显示已安装库存项的结果	[术语统一] Stock Item→库存项：统一为“库存项”
+frontend	Show shipments which have been checked	显示已核对的配送单	[术语统一] 按术语表统一
+frontend	Show shipments which have been delivered	显示已送达的配送单	[术语统一] 按术语表统一
+frontend	Show shipments which have been shipped	显示已发货的配送单	[术语统一] 按术语表统一
+frontend	Show stock for active parts	显示启用零件的库存	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Show structural locations	显示结构库位	[术语统一] 按术语表统一
+frontend	Show supplier parts on order	显示订购中的供应商零件	[术语统一] 按术语表统一
+frontend	Show the number of build orders which are currently active	显示当前启用的生产订单数量	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	Show the number of pending sales order shipments	显示待处理销售配送单数量	[术语统一] 按术语表统一
+frontend	Show the number of stock items which are stale	显示临期库存项数量	[术语统一] 按术语表统一
+frontend	Show trackable assemblies	显示可跟踪的装配件	[术语统一] 按术语表统一
+frontend	Stale Stock Items	临期库存项	[术语统一] 按术语表统一
+frontend	Stock items allocated	分配的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+frontend	Stock Location Type	库位类型	[术语统一] 按术语表统一
+frontend	Stock Location Types	库位类型	[术语统一] 按术语表统一
+frontend	Store at default location	存储在默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Subscribed Parts	已订阅零件	[术语统一] 按术语表统一
+frontend	Test result for installed stock item	已安装库存项的测试结果	[术语统一] Stock Item→库存项：统一为“库存项”
+frontend	The assembled part may not have a Bill of Materials (BOM) defined, or the BOM is empty.	该装配件可能未定义物料清单（BOM），或 BOM 为空。	[术语统一] 按术语表统一
+frontend	The Bill of Materials for this assembly has not been validated.	此装配件的物料清单尚未验证。	[术语统一] 按术语表统一
+frontend	The following installed items will be uninstalled during disassembly	拆解过程中将卸载以下已安装项目	[术语统一] 按术语表统一
+frontend	The following items are installed within this stock item, but do not match a listed component. They will be uninstalled during disassembly.	此库存项内已安装以下项目，但它们不在已列出的组件中。拆解时这些项目将被卸载。	[术语统一] 按术语表统一
+frontend	The plugin was activated	插件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	The selected assemblies will be updated with the new component.	所选装配件将使用新组件更新。	[术语统一] 按术语表统一
+frontend	The selected plugin will be activated	所选插件将被启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+frontend	This action cannot be easily undone, so please ensure you have selected the correct assemblies.	此操作不易撤销，因此请确保您已选择正确的装配件。	[术语统一] 按术语表统一
+frontend	This stock item is in production	此库存项正在生产中	[术语统一] 按术语表统一
+frontend	This stock item is stale	此库存项已临期	[术语统一] 按术语表统一
+frontend	Transfer selected items to the specified location.	将选定物料转移至指定库位。	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+frontend	Uncheck Shipment	取消核对配送单	[术语统一] 按术语表统一
+frontend	Uninstall stock item	卸载库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+frontend	Variant of	变体父项	[术语统一] 按术语表统一
+frontend	View Shipment	查看配送单	[术语统一] 按术语表统一
+backend	A list of stock items must be provided	必须提供库存项列表	[术语统一] 按术语表统一
+backend	Accept a zero quantity for BOM item for part. Enables using setup quantity to define a quantity required per build, independent of build quantity	允许物料清单项的数量为零。启用后可按装配/设置数量定义单次生产所需数量，与生产总数量无关	[术语统一] 按术语表统一
+backend	Activate this plugin	启用此插件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Active Variants Only	仅限启用的变体	[术语统一] 按术语表统一
+backend	Additional note for incoming stock items	入库库存项的附加备注	[术语统一] 按术语表统一
+backend	Admin Dashboard Item	管理仪表盘项	[术语统一] 按术语表统一
+backend	All filter must only be used with true	all 筛选参数只能为 true	[术语统一] 按术语表统一
+backend	Allow changing the IPN value while editing a part	允许在编辑零件时更改 IPN 值	[术语统一] 按术语表统一
+backend	Allow Deletion from Assembly	允许从装配件中删除	[术语统一] 按术语表统一
+backend	Allow deletion of parts which are used in an assembly	允许删除已用于装配件的零件	[术语统一] 按术语表统一
+backend	Allow Duplicate IPN	允许重复 IPN	[术语统一] 按术语表统一
+backend	Allow Editing IPN	允许编辑 IPN	[术语统一] 按术语表统一
+backend	Allow editing of purchase orders after they have been shipped or completed	允许在采购订单发货或完成后编辑采购订单	[术语统一] 按术语表统一
+backend	Allow editing of sales orders after they have been shipped or completed	允许在销售订单发货或完成后编辑销售订单	[术语统一] 按术语表统一
+backend	Allow multiple parts to share the same IPN	允许多个零件共用同一 IPN	[术语统一] 按术语表统一
+backend	Allow stock items which are not in stock to be transferred between stock locations	允许在库位之间调拨不在库（库存量为零）的库存项	[术语统一] 按术语表统一
+backend	Allow stock items with different status codes to be merged	允许合并具有不同状态代码的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Allow stock items with different supplier parts to be merged	允许合并具有不同供应商零件的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	An external build order is required for assembly parts	装配件需要外部生产订单	[术语统一] 按术语表统一
+backend	Assembly BOM has not been validated	装配件物料清单尚未验证	[术语统一] 按术语表统一
+backend	Assembly part is active	装配件已启用	[术语统一] 按术语表统一
+backend	Assembly part is locked	装配件已锁定	[术语统一] 按术语表统一
+backend	Assembly part is testable	装配件可测试	[术语统一] 按术语表统一
+backend	Assembly part is trackable	装配件可追踪	[术语统一] 按术语表统一
+backend	Assembly Revision Only	仅限装配件版本	[术语统一] 按术语表统一
+backend	Assign allocations to this shipment	将分配明细分配至此配送单	[术语统一] 按术语表统一
+backend	At least two stock items must be provided	必须提供至少两个库存项	[术语统一] 按术语表统一
+backend	Auto Issue Build Orders	自动下达生产订单	[术语统一] 按术语表统一
+backend	Auto Issue Orders	自动下达订单	[术语统一] 按术语表统一
+backend	Auto Issue Purchase Orders	自动下达采购订单	[术语统一] 按术语表统一
+backend	Auto Issue Return Orders	自动下达退货订单	[术语统一] 按术语表统一
+backend	Auto Issue Sales Orders	自动下达销售订单	[术语统一] 按术语表统一
+backend	Automatically default to showing items/parts instead of sub-levels for locations or categories with no children	对于没有子项的库位或类别，默认直接显示项目或零件，而不是子层级	[术语统一] 按术语表统一
+backend	Automatically issue build orders on the assigned target date	在指定的目标日期自动下达生产订单	[术语统一] Issue（单据）=下达
+backend	Automatically issue orders on the assigned target date	在指定的目标日期自动下达订单	[术语统一] 按术语表统一
+backend	Automatically issue orders that are backdated	自动下达目标日期已过的订单	[术语统一] 按术语表统一
+backend	Automatically issue purchase orders on the assigned target date	在指定的目标日期自动下达采购订单	[术语统一] Issue（单据）=下达
+backend	Available Substitute Stock	可用替代料库存	[术语统一] 按术语表统一
+backend	BOM item cannot be modified - assembly is locked	无法修改物料清单项——装配件已锁定	[术语统一] 按术语表统一
+backend	BOM item cannot be modified - variant assembly is locked	无法修改物料清单项——变体装配件已锁定	[术语统一] 按术语表统一
+backend	BOM item is not valid for the selected stock item	所选库存项无法使用该 BOM 项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	BOM Item Substitute	物料清单替代料	[术语统一] 按术语表统一
+backend	BOM Reference	物料清单参考号	[术语统一] 按术语表统一
+backend	Build for this stock item	此库存项的生产订单	[术语统一] 按术语表统一
+backend	Build order %(build)s - building %(quantity)s x %(part)s	生产订单 %(build)s - 生产 %(quantity)s x %(part)s	[术语统一] 按术语表统一
+backend	Build order cannot be created for an inactive part	无法为停用的零件创建生产订单	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Build Order Reference Pattern	生产订单编号模式	[术语统一] 按术语表统一
+backend	Build order which consumed this stock item	消耗此库存项的生产订单	[术语统一] 按术语表统一
+backend	Build orders can only be linked to assembly parts	生产订单只能关联到装配件	[术语统一] 按术语表统一
+backend	Build output	生产产出	[术语统一] 按术语表统一
+backend	Build output has already been completed	生产产出已完成	[术语统一] 按术语表统一
+backend	Build reference does not point to the same part object	生产订单编号未指向同一个零件对象	[术语统一] 按术语表统一
+backend	Can Build	可生产	[术语统一] 按术语表统一
+backend	Cannot allocate stock item to a line with a different part	无法将库存项分配给具有不同零件的行	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Cannot allocate stock to a line without a part	无法向没有零件的行项目分配库存	[术语统一] 按术语表统一
+backend	Cannot assign stock to structural location	无法将库存分配到结构库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Cannot delete this part as it is used in an assembly	无法删除此零件，因为它已用于装配件中	[术语统一] 按术语表统一
+backend	Cannot select a structural location	无法选择一个结构性库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Cascade Locations	级联库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Chinese (Simplified)	中文（简体）	[术语统一] 按术语表统一
+backend	Chinese (Traditional)	中文（繁体）	[术语统一] 按术语表统一
+backend	Component part is active	元器件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Component part is an assembly	该组件是一个装配件	[术语统一] 按术语表统一
+backend	Copy extra line items from the original order	从原始订单复制附加行项目	[术语统一] 按术语表统一
+backend	Copy Extra Lines	复制附加行	[术语统一] 术语统一：Extra Line→附加行
+backend	Copy Substitute Parts	复制替代零件	[术语统一] 按术语表统一
+backend	Copy substitute parts when duplicate BOM items	复制物料清单项时同时复制替代零件	[术语统一] 按术语表统一
+backend	Courier shipping notes	快递发货备注	[术语统一] 按术语表统一
+backend	Customer order reference code	客户订单参考号	[术语统一] 按术语表统一
+backend	Customer Reference 	客户参考号	[术语统一] 按术语表统一
+backend	Customer to assign stock items	要分配库存项的客户	[术语统一] 按术语表统一
+backend	Date of delivery of shipment	配送单送达日期	[术语统一] 按术语表统一
+backend	Date order was issued	订单下达日期	[术语统一] 按术语表统一
+backend	Date that this stock item was created	该库存项创建日期	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Default icon for all locations that have no icon set (optional)	为所有未设置图标的库位指定默认图标（可选）	[术语统一] 按术语表统一
+backend	Default location for parts in this category	此类别零件的默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Delete all stock items contained within this location	删除当前库位下全部库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Destination location for the component items	组件的目标存放库位	[术语统一] 按术语表统一
+backend	Destination location for uninstalled item	已卸载项目的目标库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Destination location must be specified	必须指定目标库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Destination stock location	目标库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Display installed stock items in stock tables	在库存表中显示已安装的库存项	[术语统一] 按术语表统一
+backend	Display sales order shipments in search preview window	在搜索预览窗口中显示销售配送单	[术语统一] 按术语表统一
+backend	Display stock items in search preview window	在搜索预览窗口中显示库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Display stock locations in search preview window	在搜索预览窗口中显示库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Duplicate IPN not allowed in part settings	零件设置中不允许重复的 IPN	[术语统一] 按术语表统一
+backend	Enable creation of default shipment with sales orders	启用为销售订单创建默认配送单	[术语统一] 按术语表统一
+backend	Enable display of subassemblies in the BOM table	在物料清单表中显示子装配件	[术语统一] 按术语表统一
+backend	Enable ownership control over stock locations and items	启用对库位和库存项的所有权管控	[术语统一] 按术语表统一
+backend	Enable plugins to run scheduled tasks	允许插件运行计划任务	[术语统一] 按术语表统一
+backend	Enable project codes	启用项目编号	[术语统一] 术语统一：Project Code→项目编号
+backend	Enable project codes for tracking projects	启用项目编号来跟踪项目	[术语统一] 术语统一：Project Code→项目编号
+backend	Enter number of stock items to serialize	输入要序列化的库存项数量	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Enter serial numbers for incoming stock items	输入入库库存项的序列号	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Exclude External Locations	排除外部库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Exclude Inactive	排除停用的	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Exclude Inactive Purchase Orders	排除停用的采购订单	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Exclude Inactive Return Orders	排除停用的退货订单	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Exclude Inactive Sales Orders	排除停用的销售订单	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Exclude Location	排除库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Exclude parameters which are inactive	排除停用的参数	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Exclude stock items from this selected location	从该选定的库位排除库存项	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Exclude stock items older than this number of days from pricing calculations	从定价计算中排除超过此天数的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Exclude stock items which are not available from the search preview window	排除搜索预览窗口中不可用的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Exclude Zero Stock Entries	排除零库存项	[术语统一] 按术语表统一
+backend	Expiry date for stock item. Stock will be considered expired after this date	库存项的到期日。在此日期之后，库存将被视为过期	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Failed to consume stock item against transfer order	调拨单扣减库存项失败	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Failed to transfer stock item against transfer order	无法依据调拨单转移库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Feature Options	功能选项	[术语统一] 按术语表统一
+backend	Filter by location depth	按库位深度筛选	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Filter by numeric Location ID or the literal 'null'	按数字库位 ID 或字面量“null”筛选	[术语统一] 按术语表统一
+backend	Filter by parent location	按上级库位筛选	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Filter by top-level locations	按顶级库位筛选	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Has Shipment	有配送单	[术语统一] 按术语表统一
+backend	Hide Unavailable Stock Items	隐藏不可用的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Historical purchase order pricing overrides supplier price breaks	当存在历史采购订单价格时，将忽略供应商的价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+backend	If true, include items in child locations of the given location	若为真，则包含给定库位的所有子库位中的项目	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	In Progress	进行中	[术语统一] 按术语表统一
+backend	Include sub-locations in filtered results	在筛选结果中包含子库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Include supplier price breaks in overall pricing calculations	将供应商的价格阶梯纳入整体价格计算	[术语统一] Price Break 统一为“价格阶梯”
+backend	Include variant pricing in overall pricing calculations	将零件变体的价格纳入整体定价计算	[术语统一] 按术语表统一
+backend	Initial Stock Location	初始化库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Installed into assembly	已安装到装配件中	[术语统一] 按术语表统一
+backend	Installed stock items must exist in the BOM for the parent part	已安装的库存项必须存在于上级零件的物料清单中	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Internal Part is Active	内部零件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Internal Price Override	内部价格覆盖	[术语统一] 按术语表统一
+backend	Internal shipping notes	内部发货备注	[术语统一] 按术语表统一
+backend	Invalid items list provided	提供的项目列表无效	[术语统一] 按术语表统一
+backend	IPN must match regex pattern {pattern}	IPN 必须匹配正则表达式 {pattern}	[术语统一] 按术语表统一
+backend	IPN Regex	IPN 正则表达式	[术语统一] 按术语表统一
+backend	Is the plugin active	插件是否启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Is this company active?	这家公司是否启用？	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Is this part active?	这个零件是否已启用？	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Is this project code active?	此项目编号是否启用？	[术语统一] 术语统一：Project Code→项目编号
+backend	Is this selection list entry active?	该选择列表项是否处于启用状态？	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Issue Backdated Orders	下达目标日期已过的订单	[术语统一] 按术语表统一
+backend	Issued	已下达	[术语统一] 按术语表统一
+backend	Issued by	下达人	[术语统一] 按术语表统一
+backend	Item must be in stock	项目必须在库	[术语统一] 按术语表统一
+backend	Item must have a build reference if is_building=True	如果 is_building=True，则库存项必须具有生产订单编号	[术语统一] 按术语表统一
+backend	Items can only be received against orders which are in progress	只能根据进行中的订单接收物品	[术语统一] 按术语表统一
+backend	Limit allocation to these build lines (leave blank to allocate all lines)	仅分配物料至指定生产行项目（留空则允许分配到所有行项目）	[术语统一] 按术语表统一
+backend	Line item reference	行项目参考号	[术语统一] 按术语表统一
+backend	List of items must be provided for bulk operation	批量操作必须提供项目列表	[术语统一] 按术语表统一
+backend	Location changed	库位已更改	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Location to receive items into	项目接收库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Location type	库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Manufacturer part matching this MPN already exists	已存在匹配此 MPN 的制造商零件	[术语统一] 按术语表统一
+backend	Mark Shipped Orders as Complete	将已发货订单标记为已完成	[术语统一] 按术语表统一
+backend	Maximum cost based on internal price breaks	基于内部价格阶梯的最高成本	[术语统一] Price Break 统一为“价格阶梯”
+backend	Maximum Sale Price	最高销售价	[术语统一] 按术语表统一
+backend	Maximum sale price based on price breaks	基于价格阶梯的最高销售价	[术语统一] 按术语表统一
+backend	Minimum cost based on internal price breaks	基于内部价格阶梯的最低成本	[术语统一] Price Break 统一为“价格阶梯”
+backend	Minimum Sale Price	最低销售价	[术语统一] 按术语表统一
+backend	Minimum sale price based on price breaks	基于价格阶梯的最低销售价	[术语统一] 按术语表统一
+backend	No shipment details provided	未提供配送单详细信息	[术语统一] 按术语表统一
+backend	Notes for shipping courier	给快递公司的发货备注	[术语统一] 按术语表统一
+backend	Number of assemblies to disassemble	待拆解装配件数量	[术语统一] 按术语表统一
+backend	Number of days stock items are considered stale before expiring	库存项在到期前多少天视为“临期”	[术语统一] 按术语表统一
+backend	Number of individual stock entries at time of stocktake	盘点时的库存项数量	[术语统一] 按术语表统一
+backend	Number of stock items which have been completed	已完成并入库的库存项数量	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Only allow revisions for assembly parts	仅允许对装配件进行版本修订	[术语统一] 按术语表统一
+backend	Only use active variant parts for calculating variant pricing	仅使用启用的变体零件计算变体价格	[术语统一] 按术语表统一
+backend	Order cannot be completed as there are incomplete shipments	存在未完成的配送单，无法完成订单	[术语统一] 按术语表统一
+backend	Order Pending	订单待下达	[术语统一] 按术语表统一
+backend	Order Reference	订单编号	[术语统一] 按术语表统一
+backend	Order reference	订单编号	[术语统一] 按术语表统一
+backend	Outstanding quantity of this part scheduled to be built	此零件计划生产数量	[术语统一] 按术语表统一
+backend	Override packaging information for incoming stock items	覆盖入库库存项的包装信息	[术语统一] 按术语表统一
+backend	Packaging this stock item is stored in	存放此库存项的包装	[术语统一] 按术语表统一
+backend	Part Internal Price Break	零件内部价格阶梯	[术语统一] 按术语表统一
+backend	Part IPN (case insensitive)	零件 IPN（不区分大小写）	[术语统一] 按术语表统一
+backend	Part IPN (regex)	零件 IPN（正则表达式）	[术语统一] 按术语表统一
+backend	Part IPN contains (case insensitive)	零件 IPN 包含（不区分大小写）	[术语统一] 按术语表统一
+backend	Part is Active	零件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Part packaging	零件包装	[术语统一] 按术语表统一
+backend	Part Sale Price Break	零件销售价格阶梯	[术语统一] 按术语表统一
+backend	Part with this Name, IPN and Revision already exists.	具有此名称、IPN 和版本的零件已存在。	[术语统一] 按术语表统一
+backend	Placed	已下单	[术语统一] 按术语表统一
+backend	Plugin cannot be deleted as it is currently active	插件不能被删除，因为它当前处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Plugin cannot be uninstalled as it is currently active	插件无法卸载，因为它目前处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Plugin is not a packaged plugin	该插件不是打包插件	[术语统一] 按术语表统一
+backend	Prevent completion of shipments until items have been checked	在所有项目核对完成之前，禁止完成配送单	[术语统一] 按术语表统一
+backend	Price break quantity	价格阶梯数量	[术语统一] Price Break 统一为“价格阶梯”
+backend	Price Breaks	价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+backend	Printer Location	打印机库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Purchase History Override	采购历史价格覆盖	[术语统一] 按术语表统一
+backend	Purchase Order Reference Pattern	采购订单编号模式	[术语统一] 按术语表统一
+backend	Quantity of this part currently being in production	当前生产中的零件数量	[术语统一] 按术语表统一
+backend	Reference field cannot be empty	编号字段不能为空	[术语统一] 按术语表统一
+backend	Reference must match required pattern	编号必须符合指定格式	[术语统一] 按术语表统一
+backend	Reference number for associated invoice	关联发票的参考号	[术语统一] 按术语表统一
+backend	Reference number is too large	编号数值过大	[术语统一] 按术语表统一
+backend	Regular expression pattern for matching Part IPN	用于匹配零件 IPN 的正则表达式	[术语统一] 按术语表统一
+backend	Removed from assembly	已从装配件中移除	[术语统一] 按术语表统一
+backend	Required pattern for generating Build Order reference field	生成生产订单编号所需的模式	[术语统一] 按术语表统一
+backend	Required pattern for generating Purchase Order reference field	生成采购订单编号所需的模式	[术语统一] 按术语表统一
+backend	Required pattern for generating Return Order reference field	生成退货订单编号所需的模式	[术语统一] 按术语表统一
+backend	Required pattern for generating Sales Order reference field	生成销售订单编号所需的模式	[术语统一] 按术语表统一
+backend	Return Order reference	退货订单编号	[术语统一] 按术语表统一
+backend	Return Order Reference Pattern	退货订单编号模式	[术语统一] 按术语表统一
+backend	Revisions are only allowed for assembly parts	仅装配件允许修订版本	[术语统一] 按术语表统一
+backend	Sales Order Default Shipment	销售订单默认配送单	[术语统一] 按术语表统一
+backend	Sales order does not match shipment	销售订单与配送单不匹配	[术语统一] 按术语表统一
+backend	Sales Order Reference Pattern	销售订单编号模式	[术语统一] 按术语表统一
+backend	Sales order shipment reference	销售配送单编号	[术语统一] 按术语表统一
+backend	Sales order shipment to allocate items against	用于分配项目的销售配送单	[术语统一] 按术语表统一
+backend	Scheduled start date for this order	此订单的计划开始日期	[术语统一] 按术语表统一
+backend	Scope the printer to a specific location	将打印机定位到特定库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Search Locations	搜索库位	[术语统一] 按术语表统一
+backend	Search Sales Order Shipments	搜索销售配送单	[术语统一] 按术语表统一
+backend	Select a matching supplier part for this stock item	为此库存项选择匹配的供应商零件	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Select destination location for received items	为收到的物品选择目的地库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Select location to generate batch code for	选择要为其生成批号的库位	[术语统一] 按术语表统一
+backend	Select part to convert stock item into	选择要将库存项转换为的零件	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Select project code for this order	为此订单选择项目编号	[术语统一] 术语统一：Project Code→项目编号
+backend	Select stock item to allocate	选择要分配的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Select stock item to install	选择要安装的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Select stock items to change status	选择要更改状态的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Select the parent assembly	选择父级装配件	[术语统一] 按术语表统一
+backend	Serialized stock item must be disassembled in its entirety	序列号管控库存项必须完整拆解	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Serialized stock items	已序列化的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Server is temporarily reloading, please retry the request	服务器正在重新加载，请重试请求	[术语统一] 按术语表统一
+backend	Set stock location for counted items (optional)	为已盘点物料指定库位（可选）	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Shipment address must match the customer	配送单地址必须与该客户一致	[术语统一] 按术语表统一
+backend	Shipment does not match sales order	配送单与销售订单不匹配	[术语统一] 按术语表统一
+backend	Shipment has already been delivered	配送单已送达	[术语统一] 按术语表统一
+backend	Shipment has already been sent	配送单已发货	[术语统一] 按术语表统一
+backend	Shipment has already been shipped	配送单已发货	[术语统一] 按术语表统一
+backend	Shipment has no allocated stock items	配送单没有已分配的库存项	[术语统一] 按术语表统一
+backend	Shipment is not associated with this order	配送单与此订单无关	[术语统一] 按术语表统一
+backend	Shipment must be checked before it can be completed	配送单必须先核对才能完成	[术语统一] 按术语表统一
+backend	Shipment not found	未找到配送单	[术语统一] 按术语表统一
+backend	Shipment Requires Checking	配送单需要核对	[术语统一] 按术语表统一
+backend	Shipment tracking information	配送单跟踪信息	[术语统一] 按术语表统一
+backend	Shipped against Sales Order	依据销售订单发货	[术语统一] 按术语表统一
+backend	Shipping address for this shipment	此配送单的收货地址	[术语统一] 按术语表统一
+backend	Shipping notes for internal use	供内部使用的发货备注	[术语统一] 按术语表统一
+backend	Show full stock location in tables	在表格中显示完整库位信息	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Show Subassemblies in BOM table	在物料清单表中显示子装配件	[术语统一] 按术语表统一
+backend	Source Build	来源生产订单	[术语统一] 按术语表统一
+backend	Source Purchase Order	来源采购订单	[术语统一] 按术语表统一
+backend	Specify initial stock location for this Part	初始化指定此零件的库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stale stock notification	临期库存通知	[术语统一] 按术语表统一
+backend	Stock item has not been assigned	库存项尚未分配	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Stock item is already in stock	库存项已在库	[术语统一] 按术语表统一
+backend	Stock item is not in stock	库存项不在库	[术语统一] 按术语表统一
+backend	Stock item no longer exists	库存项已不存在	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Stock Item Pricing Age	库存项定价时间	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Stock item with installed items must be disassembled in its entirety	包含预装子项的库存项必须整体拆解	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	Stock items cannot be located into structural stock locations!	库存项不能存放在结构性库位！	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock items in multiple locations can be used interchangeably	在多个库位的库存项可以互换使用	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock items may not be directly located into a structural stock locations, but may be located to child locations.	库存项不能直接存放在结构库位中，但可以存放在其子库位中。	[术语统一] 按术语表统一
+backend	Stock Location Default Icon	库位默认图标	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock location default icon (empty means no icon)	库位默认图标（空表示没有图标）	[术语统一] 按术语表统一
+backend	Stock location for build output	生产产出的库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock location for scrapped outputs	报废品库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock location items	库位项目	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock Location type	库位类型	[术语统一] 按术语表统一
+backend	Stock location type of this location	该库位的库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Stock Location types	库位类型	[术语统一] 按术语表统一
+backend	Stock location where parts are to be sourced (leave blank to take from any location)	零件来源库位（留空则可从任意库位取货）	[术语统一] 按术语表统一
+backend	StockItem cannot be moved as it is not in stock	库存项不在库，无法移动	[术语统一] 按术语表统一
+backend	Substitute Data	替代料数据	[术语统一] 按术语表统一
+backend	Substitute part	替代零件	[术语统一] 按术语表统一
+backend	Substitute part cannot be the same as the master part	替代零件不能与主零件相同	[术语统一] 按术语表统一
+backend	Substitute Stock	替代料库存	[术语统一] 按术语表统一
+backend	Substitute {n}	替代料 {n}	[术语统一] 按术语表统一
+backend	Supplier is Active	供应商已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Supplier order reference code	供应商订单参考号	[术语统一] 按术语表统一
+backend	Supplier Part is Active	供应商零件处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
+backend	Supplier part matching this SKU already exists	已存在匹配此 SKU 的供应商零件	[术语统一] 按术语表统一
+backend	Supplier Price Break	供应商价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
+backend	This BOM item is consumable (it is not tracked in build orders)	此物料清单项为消耗品（不在生产订单中跟踪）	[术语统一] 按术语表统一
+backend	This BOM item is inherited by BOMs for variant parts	此物料清单项会被变体零件的物料清单继承	[术语统一] 按术语表统一
+backend	This is an external stock location	这是一个外部库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
+backend	Track Delivery	跟踪送达	[术语统一] 按术语表统一
+backend	Unique project code	唯一项目编号	[术语统一] 术语统一：Project Code→项目编号
+backend	Unit price	单价	[术语统一] 按术语表统一
+backend	Unit price at specified quantity	指定数量对应的单价	[术语统一] 按术语表统一
+backend	User or group responsible for this build order	该生产订单的负责人或负责组	[术语统一] 按术语表统一
+backend	User who checked this shipment	核对此配送单的用户	[术语统一] 按术语表统一
+backend	User who issued this build order	下达该生产订单的用户	[术语统一] 按术语表统一
+backend	Variant Of	变体父项	[术语统一] 按术语表统一
+backend	Where is this stock item located?	这个库存项在哪里？	[术语统一] Stock Item→库存项：统一为“库存项”
+backend	You cannot make this stock location structural because some stock items are already located into it!	您无法将此库位设为结构库位，因为其中已有库存项！	[术语统一] 按术语表统一
+both	Allocated Items	已分配项目	[前后端统一] 前后端同一 msgid 译文统一
+both	Allocated Lines	已分配行	[前后端统一] 前后端同一 msgid 译文统一
+both	Allocated to Build Orders	分配到生产订单	[前后端统一] 前后端同一 msgid 译文统一
+both	Allocated to Sales Orders	分配到销售订单	[前后端统一] 前后端同一 msgid 译文统一
+both	Asset	资产	[前后端统一] 前后端同一 msgid 译文统一
+both	Assigned to me	分配给我	[前后端统一] 前后端同一 msgid 译文统一
+both	Barcode Data	条形码数据	[前后端统一] 前后端同一 msgid 译文统一
+both	Base URL	基础 URL	[前后端统一] 前后端同一 msgid 译文统一
+both	BOM Valid	物料清单有效	[前后端统一] 前后端同一 msgid 译文统一
+both	Build Lines	生产行项目	[前后端统一] 前后端同一 msgid 译文统一
+both	Build Output	生产产出	[前后端统一] 前后端同一 msgid 译文统一
+both	Changes	变更	[前后端统一] 前后端同一 msgid 译文统一
+both	Consumable	消耗品	[前后端统一] 前后端同一 msgid 译文统一
+both	Consumed By	消耗方	[前后端统一] 前后端同一 msgid 译文统一
+both	Context	上下文	[前后端统一] 前后端同一 msgid 译文统一
+both	Creation Date	创建日期	[前后端统一] 前后端同一 msgid 译文统一
+both	Custom States	自定义状态	[前后端统一] 前后端同一 msgid 译文统一
+both	Default Currency	默认货币	[前后端统一] 前后端同一 msgid 译文统一
+both	Default Expiry	默认有效期	[前后端统一] 前后端同一 msgid 译文统一
+both	Email	邮箱	[前后端统一] 前后端同一 msgid 译文统一
+both	Email Messages	电子邮件消息	[前后端统一] 前后端同一 msgid 译文统一
+both	External Build	外协生产	[前后端统一] 前后端同一 msgid 译文统一
+both	Fail	失败	[前后端统一] 前后端同一 msgid 译文统一
+both	Failed Tasks	失败任务	[前后端统一] 前后端同一 msgid 译文统一
+both	Group	组	[前后端统一] 前后端同一 msgid 译文统一
+both	Has Pricing	有定价	[前后端统一] 前后端同一 msgid 译文统一
+both	Has Revisions	有修订版本	[前后端统一] 前后端同一 msgid 译文统一
+both	Has Stocktake Date	有盘点日期	[前后端统一] 前后端同一 msgid 译文统一
+both	ID	ID	[前后端统一] 前后端同一 msgid 译文统一
+both	Importing Data	正在导入数据	[前后端统一] 前后端同一 msgid 译文统一
+both	Include Installed	包含已安装项	[前后端统一] 前后端同一 msgid 译文统一
+both	Inherited	已继承	[前后端统一] 前后端同一 msgid 译文统一
+both	Invoice Number	发票编号	[前后端统一] 前后端同一 msgid 译文统一
+both	Is File	是文件	[前后端统一] 前后端同一 msgid 译文统一
+both	Is Link	是链接	[前后端统一] 前后端同一 msgid 译文统一
+both	Is Revision	是修订版本	[前后端统一] 前后端同一 msgid 译文统一
+both	Lookup Field	查找字段	[前后端统一] 前后端同一 msgid 译文统一
+both	Merge returned items into existing stock items if possible	如有可能，将退回项目合并到现有库存项	[前后端统一] 前后端同一 msgid 译文统一
+both	Minimum stock	最低库存	[前后端统一] 前后端同一 msgid 译文统一
+both	Model Type	模型类型	[前后端统一] 前后端同一 msgid 译文统一
+both	MPN	制造商零件编号（MPN）	[前后端统一] 前后端同一 msgid 译文统一
+both	Order Details	订单详情	[前后端统一] 前后端同一 msgid 译文统一
+both	Page Not Found	找不到页面	[前后端统一] 前后端同一 msgid 译文统一
+both	Page Size	页面大小	[前后端统一] 前后端同一 msgid 译文统一
+both	Parent Build	父级生产订单	[前后端统一] 前后端同一 msgid 译文统一
+both	Parent Item	父项	[前后端统一] 前后端同一 msgid 译文统一
+both	Parent stock item	父级库存项	[前后端统一] 前后端同一 msgid 译文统一
+both	Part IPN	零件 IPN	[前后端统一] 前后端同一 msgid 译文统一
+both	Pending Tasks	待处理任务	[前后端统一] 前后端同一 msgid 译文统一
+both	Position	职位	[前后端统一] 前后端同一 msgid 译文统一
+both	Quantity is required	数量为必填项	[前后端统一] 前后端同一 msgid 译文统一
+both	Read	读取	[前后端统一] 前后端同一 msgid 译文统一
+both	Replace	替换	[前后端统一] 前后端同一 msgid 译文统一
+both	Required for Build Orders	生产订单必填项	[前后端统一] 前后端同一 msgid 译文统一
+both	Return	退货	[前后端统一] 前后端同一 msgid 译文统一
+both	Rounding Multiple	取整倍数	[前后端统一] 前后端同一 msgid 译文统一
+both	Sale Price	销售价格	[前后端统一] 前后端同一 msgid 译文统一
+both	Sample	示例	[前后端统一] 前后端同一 msgid 译文统一
+both	Scheduled Tasks	计划任务	[前后端统一] 前后端同一 msgid 译文统一
+both	Selection List Entries	选择列表项	[前后端统一] 前后端同一 msgid 译文统一
+both	Snippet	报表片段	[前后端统一] 前后端同一 msgid 译文统一
+both	Source Location	来源库位	[前后端统一] 前后端同一 msgid 译文统一
+both	Stock Expiry	库存有效期	[前后端统一] 前后端同一 msgid 译文统一
+both	Stock transaction notes	库存交易备注	[前后端统一] 前后端同一 msgid 译文统一
+both	Stocktake After	盘点时间晚于	[前后端统一] 前后端同一 msgid 译文统一
+both	Stocktake Before	盘点时间早于	[前后端统一] 前后端同一 msgid 译文统一
+both	Testable	可测试	[前后端统一] 前后端同一 msgid 译文统一
+both	Tracked	可追踪	[前后端统一] 前后端同一 msgid 译文统一
+both	Transfer Order Line Item	调拨单行项目	[前后端统一] 前后端同一 msgid 译文统一
+both	Updated	已更新	[前后端统一] 前后端同一 msgid 译文统一
+both	Updated After	更新时间晚于	[前后端统一] 前后端同一 msgid 译文统一
+both	Updated Before	更新时间早于	[前后端统一] 前后端同一 msgid 译文统一
+both	Virtual	虚拟	[前后端统一] 前后端同一 msgid 译文统一
+both	You do not have permission to view this page.	您没有权限查看此页面。	[前后端统一] 前后端同一 msgid 译文统一
+both	Action	操作	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Deleted	已删除	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Delivery Address	收货地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Field	字段	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Internal	内部	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Last Used	最后使用时间	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Pricing	定价	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Provider	提供商	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Provider ID	提供商 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Receiving Company	收货公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Revocation Reason	撤销原因	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Revoked By	撤销人	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+both	Secret Generated	密钥已生成	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	+ {0} more (expand row to view)	还有 {0} 项（展开行查看）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	A human-readable name for the OAuth application	OAuth 应用的可读名称	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Access was denied by the identity provider.	身份提供商拒绝了访问。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Accessed	已访问	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Account Mapping	账户映射	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	ACS	ACS	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add column after	在后方插入列	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add column before	在前方插入列	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add Generic App	添加通用应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add Note Template	添加备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add OAuth Application	添加 OAuth 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add OIDC App	添加 OIDC 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add OIDC SSO Application	添加 OIDC SSO 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add row after	在下方插入行	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add row before	在上方插入行	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add SAML App	添加 SAML 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add SAML SSO Application	添加 SAML SSO 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add SSO Application	添加 SSO 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Add this callback URL to your OIDC provider.	将此回调 URL 添加到您的 OIDC 提供商。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Allocated part differs from the BOM part	已分配的零件与物料清单中的零件不同	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Allows for quick scanning of barcodes with your device's camera or a handheld scanner.	支持使用设备摄像头或手持扫描器快速扫描条形码。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	An error occurred during SSO login ({error}).	SSO 登录时发生错误（{error}）。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	An error occurred while completing SSO registration. Please try logging in again.	完成 SSO 注册时发生错误，请重新登录。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Attribute Mapping	属性映射	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Audit Log	审计日志	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Audit Log Disabled	审计日志已禁用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Audit Log Settings	审计日志设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Authorization Grant Type	授权类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Barcode Scanner	条形码扫描器	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Base URL of the OIDC provider	OIDC 提供商的基础 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Batch code of this stock item	此库存项的批号	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Build Description	生产描述	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Built-in	内置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Changes are not currently being recorded in the audit log	当前未在审计日志中记录更改	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Client ID	客户端 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Client Secret	客户端密钥	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Client Type	客户端类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Command Palette	命令面板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Complete Registration	完成注册	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Complete Your Registration	完成注册	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Conflict	冲突	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Consumable Part	消耗品零件	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Copy these values now. The client secret is only shown once.	请立即复制这些值。客户端密钥仅显示一次。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	CORS is set to allow all origins.	CORS 已设置为允许所有来源。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	CORS Settings	CORS 设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete column	删除列	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete Note	删除备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete Note Template	删除备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete OAuth Application	删除 OAuth 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete row	删除行	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete SSO Application	删除 SSO 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Delete table	删除表格	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Depending on your instance and user settings notifications are delivered through various channels. This notification bar is annotated with a bell when there are unread user interface notifications.	通知会根据实例和用户设置通过多种渠道发送；当有未读的界面通知时，此通知栏会显示铃铛标记。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Disable SCIM	禁用 SCIM	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Dismiss permanently	永久关闭	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Display name for this SAML identity provider	此 SAML 身份提供商的显示名称	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Each supplier pack contains	每个供应商包装包含	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Edit Note	编辑备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Edit note	编辑备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Edit Note Template	编辑备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Edit SSO Application	编辑 SSO 应用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Enable SCIM	启用 SCIM	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Enter a reason for revoking this token	输入撤销此令牌的原因	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Entity ID of the SAML identity provider	SAML 身份提供商的实体 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Error disabling SCIM	禁用 SCIM 时出错	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Error generating SCIM secret	生成 SCIM 密钥时出错	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Error regenerating OAuth client secret	重新生成 OAuth 客户端密钥时出错	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	External Identities can be pushed to InvenTree via Single Sign-On (SSO) and SCIM.	外部身份可以通过单点登录（SSO）和 SCIM 推送到 InvenTree。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Failed to update note: {0}	更新备注失败：{0}	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Failed to upload image	图片上传失败	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Filter by action type	按操作类型筛选	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Filter by the type of item which was changed	按变更对象类型筛选	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Filter by the user who made the change	按变更用户筛选	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Filter {title}...	筛选 {title}...	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Finish editing	完成编辑	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	First Use Tour	新手引导	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	First Use Tour available	新手引导可用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Flashlight	手电筒	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Flashlight control is not supported on this device	此设备不支持手电筒控制	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	From Template	从模板创建	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Frontend Single Sign-On (SSO) is based on django-allauth. By default generic OIDC (client) and SAML providers are enabled.<0/>You can add more specific providers using the `INVENTREE_SOCIAL_BACKENDS` config key. After a restart those providers become available below.<1/>The documentation goes more in depth on SSO setup steps.	前端单点登录（SSO）基于 django-allauth。默认启用通用 OIDC（客户端）和 SAML 提供商。<0/>您可以使用 `INVENTREE_SOCIAL_BACKENDS` 配置项添加更多专用提供商，重启后这些提供商将在下方可用。<1/>文档中有关于 SSO 配置步骤的更详细介绍。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Function Toggle - effects system behavior and/or feature visibility	功能开关：影响系统行为和/或功能可见性	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Grant Type	授权类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Guided tour for first-time users	面向新用户的引导教程	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Hidden	已隐藏	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Identity Federation	身份联合	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Identity Provider Settings	身份提供商设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IdP Entity ID	IdP 实体 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IdP Metadata URL	IdP 元数据 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IdP SLO URL	IdP SLO URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IdP SSO URL	IdP SSO URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IdP X.509 Certificate	IdP X.509 证书	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	If enabled, users will not be prompted to authorize this application when logging in - use with caution!	启用后，用户登录时将不会被提示授权此应用——请谨慎使用！	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Include changes to related items (e.g. line items)	包含关联对象（如行项目）的变更	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Include Related	包含关联对象	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Inline IdP signing certificate	内嵌 IdP 签名证书	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Inline IdP single logout URL	内嵌 IdP 单点登出 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Inline IdP single sign-on URL	内嵌 IdP 单点登录 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Insert table	插入表格	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	InvenTree can act as an Identity Provider for external applications via the built-in oAuth2 provider.	InvenTree 可通过内置的 OAuth2 提供商为外部应用充当身份提供商。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	InvenTree can be integrated with external Identity Providers and act as one.	InvenTree 可以与外部身份提供商集成，也可以作为身份提供商使用。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	IP Address	IP 地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	It looks like you did not complete the First Use Tour yet.	您似乎还没有完成新手引导。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Leave	离开	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Limit this template to a specific model type, or leave blank for all models	将此模板限定为特定模型类型，留空则适用于所有模型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Login was cancelled.	登录已取消。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Main Menu	主菜单	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Map SAML attributes to uid, email, and email_verified	将 SAML 属性映射到 uid、email 和 email_verified	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Metadata	元数据	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	More settings can be found in the <0>system settings</0>.	更多设置可在<0>系统设置</0>中找到。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Navigation Area	导航区	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Navigation Drawer	导航抽屉	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	New Value	新值	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	No changes recorded	未记录任何更改	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	No history found	未找到历史记录	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	No line items	没有行项目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Note Actions	备注操作	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Note Template	备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Note Templates	备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Note templates can be used to create pre-defined notes which can be easily added to any model instance.	备注模板可用于创建预定义备注，方便添加到任意模型实例。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Note updated	备注已更新	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Notification could not be sent	无法发送通知	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OAuth application created	OAuth 应用已创建	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OAuth application secret regenerated	OAuth 应用密钥已重新生成	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OAuth PKCE Enabled	已启用 OAuth PKCE	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OAuth secret rotated	OAuth 密钥已轮换	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	oAuth2 Provider	OAuth2 提供商	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Object was deleted	对象已删除	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OIDC Callback URL	OIDC 回调 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OIDC claim used as the user's unique identifier	用作该用户唯一标识符的 OIDC 声明	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	OIDC Server URL	OIDC 服务器 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Old Value	旧值	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Optional service provider entity ID	可选的服务提供商实体 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Optionally pre-fill this note from an existing template	可选择从现有模板预填此备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Organization Slug	组织标识	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Overrides the top-level batch code ("{topLevelBatchCode}") for this line item	覆盖此行项目的顶层批号（“{topLevelBatchCode}”）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Pin	固定	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Progress	进度	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Provides information about the InvenTree instance, including version details and relevant links. Important for bug reports.	提供有关 InvenTree 实例的信息，包括版本详情和相关链接，对提交错误报告很重要。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity of stock allocated to orders	已分配给订单的库存数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity of stock which is not allocated to orders	未分配给订单的库存数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity of this supplier part in stock	此供应商零件的库存数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity on order from outstanding purchase orders	未完成采购订单的订购数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity required for outstanding orders	未完成订单所需数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity scheduled to be built by outstanding build orders	未完成生产订单的计划生产数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quantity which is not allocated to orders	未分配给订单的数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Quickly access commands and actions anywhere using the command palette. Available commands are dependent on your current context. Use cmd + k to open it anywhere.	使用命令面板可在任意位置快速访问命令和操作；可用命令取决于当前上下文，按 cmd + k 可在任意位置打开。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Redirect URIs	重定向 URI	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Regenerate Secret	重新生成密钥	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Register these URLs with your SAML identity provider.	将这些 URL 注册到您的 SAML 身份提供商。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Registration Failed	注册失败	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Registration via SSO is currently disabled.	目前已禁用通过 SSO 注册。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Reset note content	重置备注内容	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Revoke Token	撤销令牌	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Rotate Secret	轮换密钥	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Rotating the secret immediately invalidates the previous one - update your Identity Provider's configuration straight away.	轮换密钥会立即使旧密钥失效，请立即更新身份提供商的配置。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SAML Service URLs	SAML 服务 URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Save note	保存备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM allows an external Identity Provider (e.g. Okta, Microsoft Entra ID, OneLogin) to automatically provision and deprovision Users and Groups.	SCIM 允许外部身份提供商（如 Okta、Microsoft Entra ID、OneLogin）自动预配和取消预配用户与用户组。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM Bearer Secret	SCIM 持有者密钥	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM disabled	SCIM 已禁用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM enabled	SCIM 已启用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM Provisioning	SCIM 预配	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SCIM secret rotated	SCIM 密钥已轮换	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Security relevant setting	安全相关设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Serial number of this stock item	此库存项的序列号	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Service Provider Settings	服务提供商设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Shortfall between total stock and required quantity	总库存与所需数量之间的缺口	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Show companies which represent your own organization	显示代表您自己组织的公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Sign Algorithm	签名算法	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Single Sign-On (SSO)	单点登录（SSO）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Skip Authorization	跳过授权	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SLS	SLS	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SP Entity ID	SP 实体 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SSO Login Failed	SSO 登录失败	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	SSO registration is currently disabled.	目前已禁用 SSO 注册。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Start Tour	开始引导	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Stay	留在此页	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	System	系统	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The admin center provides access to administrative functions and can be used to manage various functions required for operation of the instance like user management, templates, parameters, plugins.	管理中心提供管理功能，可用于管理实例运行所需的各项功能，如用户管理、模板、参数和插件。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The algorithm used to sign the OAuth2 tokens - required for OIDC	用于签发 OAuth2 令牌的算法——OIDC 必需	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The global search allows you to quickly find items across all objects. You can configure which objects categories are included in the search and how terms are matched.	全局搜索可帮助您在所有对象中快速查找项目，您可以配置搜索包含哪些对象类别以及如何匹配关键词。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The main menu allows you to access preferences and access system-wide settings. Options depend on your permissions.	主菜单可用于访问偏好设置和系统级设置，可用选项取决于您的权限。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The main menu provides access to top level navigation targets. Plugins can extend the menu with additional options.	主菜单提供对顶级导航入口的访问；插件可以为其添加更多选项。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The navigation area provides quick access to different sections of the application.	导航区可快速访问应用的各个部分。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The new bearer secret is only shown once	新的持有者密钥仅显示一次	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The new client secret is only shown once	新的客户端密钥仅显示一次	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The price is the cost of a single supplier pack, not the total cost for the specified quantity.	价格是单个供应商包装的费用，而不是指定数量的总费用。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The quantity is the number of supplier packs which must be purchased for this price break to apply.	数量是指适用此价格阶梯时必须购买的供应商包装数。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The SCIM provisioning endpoint has been disabled and its secret revoked	SCIM 预配端点已禁用，其密钥已撤销	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The type of OAuth client (confidential or public - prefer public for browser-based applications)	OAuth 客户端类型（机密或公开——基于浏览器的应用建议选择公开）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The type of OAuth2 grant schema to use - authorization code is recommended for most applications	要使用的 OAuth2 授权模式类型——大多数应用建议使用授权码模式	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	The user settings menu allows you to configure your personal preferences and account settings. This also contains security and notification settings.	用户设置菜单可配置个人偏好和账户设置，其中还包含安全与通知设置。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	There are no notes here yet.	这里还没有备注。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	There is no stock available for this part	此零件目前没有可用库存	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	There is no stock available for this supplier part	此供应商零件目前没有可用库存	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This build order is fulfilled by an external supplier	此生产订单由外部供应商完成	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This company is inactive	此公司已停用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This is a consumable part	这是一个消耗品零件	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This is a virtual part, which is not tracked in stock	这是一个虚拟零件，不进行库存跟踪	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This part is inactive	此零件已停用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This secret is only shown once - copy it now and store it in your Identity Provider's SCIM configuration. It cannot be retrieved again, only rotated.	此密钥仅显示一次，请立即复制并保存到身份提供商的 SCIM 配置中；之后无法再次获取，只能轮换。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This shipment has been checked	此配送单已核对	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This shipment has been delivered	此配送单已送达	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This shipment has been sent	此配送单已发货	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This shipment has not been checked	此配送单尚未核对	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This shipment has not yet been sent	此配送单尚未发货	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This stock item has passed its expiry date	此库存项已超过有效期	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This stock item is approaching its expiry date	此库存项即将到达有效期	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This stock item is currently being built	此库存项正在生产中	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This stock item is not available in stock	此库存项当前无可用库存	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	This supplier part is inactive	此供应商零件已停用	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Toggle header row	切换表头行	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Total quantity of this part in stock	此零件的库存总量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Total quantity of this stock item	此库存项的总数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Turn off flashlight	关闭手电筒	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Turn on flashlight	打开手电筒	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	UID Field	UID 字段	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Unique provider identifier, normally the IdP entity ID	提供商的唯一标识符，通常为 IdP 实体 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Unpin	取消固定	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Unsaved Changes	有未保存的更改	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Updated by	更新人	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	URL	URL	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	URL-safe identifier used in SAML login and metadata URLs	用于 SAML 登录和元数据 URL 的 URL 安全标识符	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Use NameID for Email	使用 NameID 作为邮箱	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Use Proof Key for Code Exchange during OIDC login with this application	使用此应用进行 OIDC 登录时启用 PKCE（Proof Key for Code Exchange）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Use the SAML NameID value as the user's email address	使用 SAML NameID 值作为用户的邮箱地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Use this or provide the inline IdP settings below	使用此项，或在下方提供内嵌 IdP 设置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Using the icon you can open and close the navigation drawer which contains most available pages accessible to you.	使用该图标可以打开或关闭导航抽屉，其中包含您可以访问的大部分页面。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	View all {count} line items	查看全部 {count} 个行项目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	You do not have permission to log in this way.	您没有权限以这种方式登录。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	You have signed in with {providerName}, but no matching account exists yet. Confirm your details below to create one.	您已通过 {providerName} 登录，但尚未找到匹配的账户。请在下方确认您的信息以创建账户。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	You have unsaved changes. Are you sure you want to leave this panel?	您有未保存的更改。确定要离开此面板吗？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	You need to reauthenticate to continue.	您需要重新进行身份验证才能继续。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	your provider	您的身份提供商	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	Your SSO sign-in session has expired. Please try logging in again.	您的 SSO 登录会话已过期，请重新登录。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+frontend	{0} (deleted)	{0}（已删除）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	A new API token '{name}' was issued for your account	为您的账户签发了新的 API 令牌“{name}”	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	A new API token '{name}' was issued for your account by {issuer}	{issuer} 为您的账户签发了新的 API 令牌“{name}”	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	A SocialApp with this provider already exists	已存在使用此提供商的 SocialApp	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	A user with this email address already exists	使用此邮箱地址的用户已存在	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Actor Username	操作人用户名	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Allow Link Proof	允许链接证明	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Allow other instances to verify the server identity without revealing the instance ID	允许其他实例验证服务器身份而不泄露实例 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	API Token Issued	API 令牌已签发	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	As entered by the user or action during revocation	用户输入或撤销操作时填写的内容	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Attachment Count	附件数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Audit Log Deletion Interval	审计日志删除间隔	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Audit Log Entries	审计日志条目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Audit log entries will be deleted after specified number of days	审计日志条目将在指定天数后删除	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Audit Log Entry	审计日志条目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Cannot delete line items which have received stock	无法删除已接收库存的行项目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Cascade Depth	级联深度	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Catalan	加泰罗尼亚语	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Change Details	变更详情	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Change Type	变更类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Click on the following link to review your API tokens	点击以下链接查看您的 API 令牌	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Contact does not match the customer	联系人与客户不匹配	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Content	内容	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Copy initial data from another stock item	从其他库存项复制初始数据	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Copy notes from the original item	从原始对象复制备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Copy Test Results	复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Copy test results from the original stock item	从原始库存项复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Could not convert from provided currencies to {currency}	无法将提供的货币换算为 {currency}	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Currency for this price break	此价格阶梯使用的货币	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Default destination location for received goods on new purchase orders	新建采购订单时收货的默认目标库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Default internal company	默认内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Default Receive Location	默认收货库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Delete audit log entries older than the specified number of days	删除早于指定天数的审计日志条目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Delete Old Audit Log Entries	删除旧审计日志条目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Delivery address does not match selected receiving company	收货地址与所选的收货公司不匹配	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Delivery address for this order	此订单的收货地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Deltas	差异	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Disabling this setting will stop cleaning up groups that external users no longer belong to. This might cause security issues.	禁用此设置将停止清理外部用户已不再属于的用户组，这可能导致安全问题。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Display navigation tree permanently	永久显示导航树	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Display table column headers with rotated (vertical) text	以旋转（竖排）文字显示表格列标题	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Display the change history (audit log) panel on detail pages	在详情页面显示变更历史（审计日志）面板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Does this company represent your own organization?	此公司是否代表您自己的组织？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Duplicate Stock Item	复制库存项	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Email address for this address	此地址的电子邮箱	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Email is not configured on this server - this is a security risk.	此服务器未配置电子邮件——这存在安全风险。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable Audit Log	启用审计日志	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable build order functionality in the user interface	在用户界面中启用生产订单功能	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable Build Orders	启用生产订单	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable purchase order functionality in the user interface	在用户界面中启用采购订单功能	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable Purchase Orders	启用采购订单	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable sales order functionality in the user interface	在用户界面中启用销售订单功能	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable Sales Orders	启用销售订单	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enable the SCIM provisioning endpoint	启用 SCIM 预配端点	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Enter batch code for incoming stock items - applied to any line item which does not specify its own batch code	输入入库库存项的批号——应用于未指定自身批号的行项目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Event	事件	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Event Type	事件类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Extra line	附加行	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Generated	已生成	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	HMAC digest of the current SCIM bearer secret	当前 SCIM 持有者密钥的 HMAC 摘要	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	How many levels of the sub-assembly tree to generate child build orders for	为子装配件树生成子生产订单的层数	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Human friendly name for the application - will be displayed to users	应用的易读名称——将显示给用户	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Identifier for the pepper used in token hashing	用于令牌哈希的 Pepper 标识符	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	If you did not request this token, revoke it immediately and contact your administrator.	如果您没有申请此令牌，请立即撤销并联系管理员。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Include Children	包含子项	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Include entries for child objects (default = true)	包含子对象的条目（默认 = true）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Indicates whether the setting has been modified by the user	指示该设置是否已被用户修改	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Indicating behavior or purpose of setting.	说明该设置的行为或用途。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Internal company which is receiving the items	接收物品的内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Internal company which represents this organization	代表本组织的内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid company	无效的公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid content type	无效的内容类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid model ID	无效的模型 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid model type	无效的模型类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid model type specified for note	为备注指定的模型类型无效	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid SCIM authorization header	无效的 SCIM 授权标头	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid SCIM bearer token	无效的 SCIM 持有者令牌	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Invalid token.	无效的令牌。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Is internal	是内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Is this note a template (not linked to a specific model instance)?	此备注是模板（不关联特定模型实例）吗？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Is this the primary note for the associated model?	这是关联模型的主备注吗？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	M2M operation (add / delete)	多对多操作（添加/删除）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Model Label	模型标签	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Model type (e.g. "order.purchaseorder" or "purchaseorder")	模型类型（例如 "order.purchaseorder" 或 "purchaseorder"）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Model type cannot be changed after the import session has been created	导入会话创建后无法更改模型类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Model type does not support notes	该模型类型不支持备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	model_type must also be provided	还必须提供 model_type	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Note content	备注内容	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Note Count	备注数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Note title	备注标题	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Notes associated with this entry	与此条目关联的备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Number of attachments associated with this instance	与此实例关联的附件数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Number of notes associated with this instance	与此实例关联的备注数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Number of parameters associated with this instance	与此实例关联的参数数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Only staff users can create or edit note templates	只有管理员用户可以创建或编辑备注模板	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Optional description field	可选的描述字段	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Parameter Count	参数数量	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Parent Content Type	父级内容类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Parent Model Type	父级模型类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Parent Object PK	父级对象主键	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Pepper ID	Pepper ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Phone number for this address	此地址的电话号码	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Pin Navigation Tree	固定导航树	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Point of contact for this shipment	此配送单的联系人	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Primary key of the object (requires model_type)	对象的主键（需要提供 model_type）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Provide an IdP metadata URL, or configure the IdP SSO URL, SLO URL, and X.509 certificate.	提供 IdP 元数据 URL，或配置 IdP SSO URL、SLO URL 和 X.509 证书。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Provider is not supported	不支持此提供商	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Receiving company must be an internal company	收货公司必须是内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Receiving company must be specified when a delivery address is provided	提供收货地址时必须指定收货公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Record a history of changes made to supported models	记录受支持模型的变更历史	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Related model (for FK fields)	关联模型（用于外键字段）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Retain Audit Log Summary	保留审计日志摘要	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Rotated Table Headers	旋转表头	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	SCIM Configuration	SCIM 配置	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Secret Digest	密钥摘要	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Selected company must be marked as an internal company	所选公司必须标记为内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Serial number exceeds maximum length	序列号超出最大长度	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Show Change History	显示变更历史	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Shown	已显示	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Supplier Address	供应商地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Supplier address for this order	此订单的供应商地址	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Target model instance ID for this note	此备注的目标模型实例 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Target model type for this note	此备注的目标模型类型	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	The built-in default OIDC client cannot be deleted.	无法删除内置的默认 OIDC 客户端。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	The built-in default OIDC client secret cannot be regenerated.	无法重新生成内置的默认 OIDC 客户端密钥。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	The field holds a numeric value	该字段保存的是数值	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	The last time this tip result was updated	此提示结果最后一次更新的时间	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	This field is required	此字段为必填项	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	This field is required.	此字段为必填项。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Tip ID/Name	提示 ID/名称	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Tip Result	提示结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Tip Results	提示结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Token Version	令牌版本	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Unique identifier - required for generic providers that can be configured multiple times such as SAML or OpenID Connect	唯一标识符——对于 SAML 或 OpenID Connect 等可多次配置的通用提供商为必填项	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Unit definition results in a circular or invalid reference: %(error)s	单位定义导致循环引用或无效引用：%(error)s	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Unknown item	未知对象	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Unknown part	未知零件	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User does not have permission to create or edit notes for this model	用户没有权限为此模型创建或编辑备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User does not have permission to delete these parameters	用户没有权限删除这些参数	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User does not have permission to delete this parameter	用户没有权限删除此参数	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User does not have permission to view or change this object	用户没有权限查看或更改此对象	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User inactive or deleted.	用户已停用或已删除。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User who issued the token	签发该令牌的用户	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	User who revoked the token	撤销该令牌的用户	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Version of the API token	API 令牌版本	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Was this tip finished?	此提示是否已完成？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Was this tip shown?	此提示是否已显示？	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	When deleting old audit log entries, always keep the creation entry and the most recent entry for each item	删除旧审计日志条目时，始终保留每个对象的创建条目和最新条目	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	{part} pricing	{part} 定价	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	{substitute} (substitute for {part})	{substitute}（{part} 的替代料）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Bulgarian	保加利亚语	[补充翻译] 补全后端语言名称中文译文
+backend	Czech	捷克语	[补充翻译] 补全后端语言名称中文译文
+backend	Danish	丹麦语	[补充翻译] 补全后端语言名称中文译文
+backend	Dutch	荷兰语	[补充翻译] 补全后端语言名称中文译文
+backend	English	英语	[补充翻译] 补全后端语言名称中文译文
+backend	Farsi / Persian	波斯语	[补充翻译] 补全后端语言名称中文译文
+backend	Finnish	芬兰语	[补充翻译] 补全后端语言名称中文译文
+backend	French	法语	[补充翻译] 补全后端语言名称中文译文
+backend	German	德语	[补充翻译] 补全后端语言名称中文译文
+backend	Greek	希腊语	[补充翻译] 补全后端语言名称中文译文
+backend	Hebrew	希伯来语	[补充翻译] 补全后端语言名称中文译文
+backend	Hindi	印地语	[补充翻译] 补全后端语言名称中文译文
+backend	Hungarian	匈牙利语	[补充翻译] 补全后端语言名称中文译文
+backend	Italian	意大利语	[补充翻译] 补全后端语言名称中文译文
+backend	Japanese	日语	[补充翻译] 补全后端语言名称中文译文
+backend	Korean	韩语	[补充翻译] 补全后端语言名称中文译文
+backend	Latvian	拉脱维亚语	[补充翻译] 补全后端语言名称中文译文
+backend	Norwegian	挪威语	[补充翻译] 补全后端语言名称中文译文
+backend	Polish	波兰语	[补充翻译] 补全后端语言名称中文译文
+backend	Portuguese	葡萄牙语	[补充翻译] 补全后端语言名称中文译文
+backend	Portuguese (Brazilian)	葡萄牙语（巴西）	[补充翻译] 补全后端语言名称中文译文
+backend	Russian	俄语	[补充翻译] 补全后端语言名称中文译文
+backend	Serbian	塞尔维亚语	[补充翻译] 补全后端语言名称中文译文
+backend	Slovak	斯洛伐克语	[补充翻译] 补全后端语言名称中文译文
+backend	Slovenian	斯洛文尼亚语	[补充翻译] 补全后端语言名称中文译文
+backend	Spanish	西班牙语	[补充翻译] 补全后端语言名称中文译文
+backend	Spanish (Mexican)	西班牙语（墨西哥）	[补充翻译] 补全后端语言名称中文译文
+backend	Swedish	瑞典语	[补充翻译] 补全后端语言名称中文译文
+backend	Thai	泰语	[补充翻译] 补全后端语言名称中文译文
+backend	Turkish	土耳其语	[补充翻译] 补全后端语言名称中文译文
+backend	Vietnamese	越南语	[补充翻译] 补全后端语言名称中文译文
+both	Task ID	任务 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	A TOTP token is already registered for this account.	此账户已经注册了 TOTP 令牌。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	About the InvenTree Project	关于 InvenTree 项目	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Account Actions	账户操作	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Account details updated	账户详情已更新	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Are you sure you want to delete the selected items?	确定要删除所选的项目吗？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Are you sure you want to delete this item?	确实要删除此项目吗？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Background worker not running	后台 worker 未运行	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Barcode Data:	条形码数据：	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Description not available	描述不可用。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Django Version	Django 版本	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Don't have an account?	没有账户？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Edit Account Information	编辑账户信息	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Enter serial numbers for new stock (or leave blank)	输入新库存的序列号（或留空）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Enter the TOTP code to ensure it registered correctly	输入 TOTP 代码以确保正确注册	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Error Fetching TOTP Registration	获取 TOTP 注册时出错	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Error registering TOTP token	注册 TOTP 令牌时出错	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	High (30%)	高（30%）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	If enabled, you will not be asked for MFA on this device for 30 days.	启用后，30 天内在此设备登录免 MFA 验证。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Learn more about {code}	了解更多关于 {code} 的信息	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Licenses for dependencies of the InvenTree software	InvenTree 软件依赖许可	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Low (7%)	低（7%）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Manage InvenTree plugins	管理 InvenTree 插件	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Medium (15%)	中（15%）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	MFA details were automatically provided in the browser	浏览器自动提供了 MFA 验证信息	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	MFA Login successful	MFA 登录验证成功	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Preview not available, click "Reload Preview".	预览不可用，点击“重新加载预览”。	[排版统一] 标点、括号、空格统一
+frontend	Quartile (25%)	四分之一（25%）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Register TOTP Token	注册 TOTP 令牌	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Report a bug or request a feature on GitHub	在 GitHub 上报告错误或请求功能	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Server is deployed using docker	服务器是使用 docker 部署的	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Setting {0} updated successfully	成功更新设置 {0}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Setting {key} updated successfully	设置 {key} 更新成功	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Single Sign-On (SSO) Settings	单点登录（SSO）设置	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Template Details	模板详情	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	There are no providers connected to this account.	没有供应商连接到此账户。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Unknown model: {model_name}	未知模型：{model_name}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	Web Authentication (WebAuthn) is a web standard for secure authentication	Web 身份验证（WebAuthn）是一个安全身份验证的网络标准	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	You can sign in to your account using any of the following providers	您可以使用以下任何供应商登录到您的账户	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+frontend	{0} of {1}	第 {0} 项 / 共 {1} 项	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	A mapping from SSO groups to local InvenTree groups. If the local group does not exist, it will be created.	将 SSO 用户组映射到本地 InvenTree 用户组的对应关系表。如果本地组不存在，系统会自动创建对应的用户组。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Add transaction note (optional)	添加交易记录（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Address line 1	地址行 1	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Address line 2	地址行 2	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Allocated quantity ({q}) must not exceed available stock quantity ({a})	分配数量（{q}）不得超过可用库存数量（{a}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Allow BOM Zero Quantity	允许 BOM 数量为零	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	An update for InvenTree is available	InvenTree 有可用更新	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Announce the instance ID of the server in the server status info (unauthenticated)	在服务器状态信息中公开实例 ID（未认证状态下）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	API Key	API 密钥	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Auto-fill SSO users	自动填充 SSO 用户信息	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Automatically fill out user-details from SSO account-data	自动从 SSO 账户数据中填充用户详细信息	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Available quantity ({q}) exceeded	可用量（{q}）超出限制	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Build order {build} requires additional stock	生产订单 {build} 需补充库存	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Can this part be sold to customers?	此零件可以销售给客户吗？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Cannot make a revision of a template part	无法对模板零件进行修订	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Copy parameter templates from selected part category	从选择的零件复制参数模板	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Currency for this order (leave blank to use company default)	此订单的货币（留空以使用公司默认值）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Customize the prefix used for short barcodes, may be useful for environments with multiple InvenTree instances	自定义用于短条形码的前缀，可能对有多个 InvenTree 实例的环境有用。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Debug mode	Debug 模式	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Disabled: The full category path is displayed as a hover tooltip. Enabled: The full category path is displayed as plain text.	禁用时：完整分类路径以悬停提示框形式显示。启用时：完整分类路径以纯文本形式显示。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Disabled: The full location path is displayed as a hover tooltip. Enabled: The full location path is displayed as plain text.	禁用时：完整路径以悬停提示框形式显示。启用时：完整路径以纯文本形式显示。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Discount percentage applied to this line item (0-100)	适用于此行项目的折扣百分比（0-100）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Display PDF labels in the browser, instead of downloading as a file	在浏览器中显示 PDF 标签，而不是作为文件下载	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Display PDF reports in the browser, instead of downloading as a file	在浏览器中显示 PDF 报告，而不是作为文件下载	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Either packagename or URL must be provided	必须提供软件包名称或者 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Email (again)	电子邮件（重复）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable debug mode - returns raw HTML instead of PDF	启用 Debug 模式 - 返回原始的 HTML 而不是 PDF	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable self-registration via SSO for users on the login pages	允许用户通过登录页面的 SSO 系统注册账号	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable SSO	启用 SSO 登录	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable SSO group sync	启用 SSO 组同步	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable SSO on the login pages	在登录页面启用单点登录（SSO）功能	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable SSO registration	启用 SSO 注册	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Enable synchronizing InvenTree groups with groups provided by the IdP	启用后，将自动同步 InvenTree 用户组与身份提供商（IdP）提供的用户组	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Escape Key Closes Forms	Esc 键关闭窗体	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Expiry time (in days) for stock items of this part	此零件库存项的过期时间（天）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Feature Source (javascript)	功能源（javascript）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Filter by numeric category ID or the literal 'null'	按数字分类 ID 或字面量“null”筛选	[排版统一] 标点、括号、空格统一
+backend	Filter by numeric Stock Item ID	按数字库存项 ID 进行筛选	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Filter by output stock item ID. Use 'null' to find uninstalled build items.	按产出库存项 ID 筛选，使用“null”查找未安装的生产项。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Global ID	全局 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Group range {group} exceeds allowed quantity ({expected_quantity})	组范围 {group} 超出了允许的数量（{expected_quantity}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Group to which new users are assigned on registration. If SSO group sync is enabled, this group is only set if no group can be assigned from the IdP.	新用户注册时被分配的默认用户组。如果启用了 SSO 组同步功能，当无法从身份提供商（IdP）分配组时才会应用此分组。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	How often to check for updates (set to zero to disable)	检查更新的频率（设置为零以禁用）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	How often to update exchange rates (set to zero to disable)	检查更新的频率（设置为零以禁用）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Icon (optional)	图标（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	ID is required for updating existing records.	更新现有记录需要提供 ID。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Identifier for this message (might be supplied by external system)	此消息的标识符（可能由外部系统提供）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Identifier for this message thread (might be supplied by external system)	此消息主题的标识符（可能由外部系统提供）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	If available, internal prices override price range calculations	若存在内部价格，将覆盖 BOM 价格区间计算结果	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Instance ID	实例 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Integrated Slack notification methods	已集成 Slack 通知方法	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid domain name: {domain}	无效的域名：{domain}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid group: {group}	无效群组：{group}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid ID format provided	提供的 ID 格式无效	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid unit provided ({unit})	提供了无效的单位（{unit}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid URL: hostname could not be resolved	无效 URL：无法解析的主机名	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Invalid URL: no hostname	无效 URL：没有主机名	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	InvenTree Email Notifications	InvenTree 电子邮件通知	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	InvenTree Generic Exporter	InvenTree 通用导出器	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	InvenTree Machines	InvenTree 设备	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	InvenTree Slack Notifications	InvenTree Slack 通知	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Is this part a template part?	这个零件是一个模板零件吗？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Is this user account active	此用户账户是否已启用	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	JSON barcodes (human readable)	JSON 条形码（人类可读）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	JSON metadata field, for use by external plugins	供外部插件使用的 JSON 元数据字段	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Line 1	第 1 行	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Line 2	第 2 行	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Line item description (optional)	行项目描述（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Line number for this item (optional)	此项目的行号（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Link to address information (external)	链接地址信息（外部）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Link to external URL	指向外部资源的 URL 链接	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	List of row IDs to accept	要接受的行 ID 列表	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Message ID	消息 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Minimum charge (e.g. stocking fee)	最低费用（例如库存费）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Model ID	型号 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	New {verbose_name}	新建 {verbose_name}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	No package name or URL provided for installation	没有为安装提供软件包名称或 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	No record found with the provided ID	没有找到与提供的 ID 相关的记录	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	No result (required)	无结果（必填）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Number of unique serial numbers ({n}) must match quantity ({q})	唯一序列号（{n}）必须匹配数量（{q}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Only superuser accounts can administer plugins	只有超级用户账户可以管理插件	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Order description (optional)	订单描述（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Parent part must point to the same template	上级零件必须指向相同的模板	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part '{parent}' is  used in BOM for '{self}' (recursive)	零件“{parent}”正被用于“{self}”的物料清单（递归）	[排版统一] 标点、括号、空格统一
+backend	Part '{self}' cannot be used in BOM for '{parent}' (recursive)	零件“{self}”不能用于“{parent}”的物料清单（递归）	[排版统一] 标点、括号、空格统一
+backend	Part 2	零件 2	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part category default icon (empty means no icon)	零件类别默认图标（空表示没有图标）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part description (optional)	零件描述（可选）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part name (case insensitive)	零件名称（不区分大小写）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part name (regex)	零件名称（正则表达式）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part name contains (case insensitive)	零件名称包含（不区分大小写）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Part type ('{self.supplier_part.part}') must be {self.part}	零件类型（'{self.supplier_part.part}'）必须为 {self.part}	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Plugin '{p}' is not compatible with the current InvenTree version {v}	插件 '{p}' 与当前 InvenTree 版本 {v} 不兼容	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Provides support for exporting data from InvenTree	支持从 InvenTree 导出数据	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Provides support for scanning Mouser barcodes	为扫描 Mouser 条形码提供支持	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Purchase order Found\\rNo supplier Part Match	已找到采购订单\\r 但无匹配供应商零件	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity must be 1 for item with a serial number	有序列号的项目的数量必须是 1	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity must be 1 for serialized stock	序列化物料的数量必须为 1	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity must be 1 for serialized stock item	序列化库存项的数量必须为 1	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity must not exceed available stock quantity ({q})	数量不得超过现有库存量（{q}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity must not exceed available stock quantity ({self.quantity})	数量不得超过现有库存量（{self.quantity}）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Quantity to install must be at least 1	安装数量必须至少为 1	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Remove groups outside of SSO	移除非 SSO 来源的用户组	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Report URL Fetching	报表 URL 地址拉取	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Restrict signup to certain domains (comma-separated, starting with @)	限制注册到某些域名（逗号分隔，以 @ 开头）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Revision number (auto-increments)	修订编号（自动增量）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Select manufacturer (or leave blank to skip)	选择制造商（或为空）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Select supplier (or leave blank to skip)	选择供应商（或为空以跳过）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Serial number cannot be set if quantity greater than 1	如果数量大于 1，则不能设置序列号	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Settings for the web UI as JSON - do not edit manually!	Web 界面设置为 JSON - 不要手动编辑！	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Shared secret for HMAC	HMAC 共享密钥	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Short barcodes (space optimized)	短条形码（空间优化）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Show Spotlight	显示 Spotlight（聚焦搜索）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Slack incoming webhook URL	Slack 传入 Webhook url	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Source URL	源 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	SSO group key	SSO 组属性键	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	SSO group map	SSO 组映射关系	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Supplier Part Found\\rNo Purchase Order Match	已匹配到供应商零件\\r 但未找到对应采购订单	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Target date for this line item (leave blank to use the target date from the order)	此行项目的目标日期（留空以使用订单中的目标日期）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Target model type for template	模板的目标模型类型	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Template name	模板名称	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Template query filters (comma-separated list of key=value pairs)	模板查询筛选器（逗号分隔的键值对列表）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	The available stock for {part.name} has fallen below the configured minimum level	可用的 {part.name} 库存已经跌到设置的最低值	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	The name of the groups claim attribute provided by the IdP	身份提供商（IdP）返回的组信息声明属性名称	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	The part `{part.name}` has been triggered with a `{part_action}` event	零件 `{part.name}` 已触发 `{part_action}` 事件	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	This is a sample dashboard item. It renders a simple string of HTML content.	这是一个示例仪表板项目。它提供了一个简单的 HTML 内容字符串。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Unique key for this thread (used to identify the thread)	此主题的唯一密钥（用于识别主题）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Unique task ID	唯一任务 ID	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	URL for external manufacturer part link	外部制造商零件链接的 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	URL for external supplier part link	外部供应商零件链接的 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	URL points to a private or reserved IP address	URL 指向私有或保留 IP 地址	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	URL that is used to send messages to a slack channel	用于发送消息到 slack 频道的 URL	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Use the escape key to close modal forms	使用 ESC 键关闭模态窗体	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Valid choices for this parameter (comma-separated)	此参数的有效选择（逗号分隔）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Valid choices for this test (comma-separated)	此测试的有效选择（逗号分隔）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Whether groups assigned to the user should be removed if they are not backend by the IdP. Disabling this setting might cause security issues	当用户组未被身份提供商（IdP）支持时，是否移除该用户组。禁用此选项可能导致安全风险	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	You have 1 stock item approaching its expiry date	您有 1 个库存项即将到期	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	You have been logged out from InvenTree.	您已从 InvenTree 注销。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	You have {item_count} stock items approaching their expiry dates	您有 {item_count} 个库存项即将到期	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	{days_until_expiry} days	{days_until_expiry} 天	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
