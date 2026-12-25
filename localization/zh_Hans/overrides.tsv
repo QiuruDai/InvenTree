@@ -1,4 +1,4 @@
-# 本地简体中文翻译覆盖表（由 translation-proposals-2026-12-25.json 生成，待用户审阅确认后 apply）
+# 本地简体中文翻译覆盖表（待确认的少量条目见 reviews/translation-pending-review-2026-12-25.json）
 # 列：catalog	msgid	msgstr	note
 #   catalog: frontend | backend | both
 #   msgid:   PO 里的英文原文（区分大小写）
@@ -56,7 +56,6 @@ frontend	Active Build Orders	启用的生产订单	[术语统一] Active/Inactiv
 frontend	Active Part	启用的零件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 frontend	Add Extra Line Item	添加附加行项目	[术语统一] 术语统一：Extra Line→附加行
 frontend	Add Location Type	添加库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
-frontend	Add Price Break	新增价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 frontend	Add Project Code	添加项目编号	[术语统一] 术语统一：Project Code→项目编号
 frontend	Add project code	添加项目编号	[术语统一] 按术语表统一
 frontend	Add shipment	添加配送单	[术语统一] 按术语表统一
@@ -67,8 +66,6 @@ frontend	Assembly IPN	装配件 IPN	[术语统一] 按术语表统一
 frontend	Assign to Shipment	分配至配送单	[术语统一] 按术语表统一
 frontend	Assign to shipment	分配至配送单	[术语统一] 按术语表统一
 frontend	Assigned to Shipment	已分配至配送单	[术语统一] 按术语表统一
-frontend	Build Item	生产项	[术语统一] 按术语表统一
-frontend	Build Items	生产项	[术语统一] 按术语表统一
 frontend	Build order must be issued before stock can be allocated	必须先下达生产订单才能分配库存	[术语统一] 按术语表统一
 frontend	Cancel Build Outputs	取消生产产出	[术语统一] 按术语表统一
 frontend	Cancel Shipment	取消配送单	[术语统一] 按术语表统一
@@ -89,13 +86,11 @@ frontend	Deallocate all untracked stock for this build order	取消分配此生�
 frontend	Default location	默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 frontend	Default location selected	已选择默认库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 frontend	Delete Location Type	删除库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
-frontend	Delete Price Break	删除价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 frontend	Delete Project Code	删除项目编号	[术语统一] 术语统一：Project Code→项目编号
 frontend	Delete Stock Location	删除库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 frontend	Designates whether this user should be treated as active. Unselect this instead of deleting accounts.	指定是否将此用户视为启用用户。取消选择此选项将不会删除账户。	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 frontend	Do you want to validate the bill of materials for this assembly?	要验证此装配件的物料清单吗？	[术语统一] 按术语表统一
 frontend	Edit Location Type	编辑库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
-frontend	Edit Price Break	编辑价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 frontend	Edit Project Code	编辑项目编号	[术语统一] 术语统一：Project Code→项目编号
 frontend	Edit Shipment	编辑配送单	[术语统一] 按术语表统一
 frontend	Edit shipment	编辑配送单	[术语统一] 按术语表统一
@@ -139,7 +134,6 @@ frontend	Plugin Inactive	插件停用	[术语统一] Active/Inactive→启用/�
 frontend	Plugin is active	此插件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 frontend	Plugin is inactive	插件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 frontend	Plugin is not active	插件停用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
-frontend	Price Break	价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 frontend	Primary Assembly	主装配件	[术语统一] 按术语表统一
 frontend	Primary assembly for comparison	用于比较的主装配件	[术语统一] 按术语表统一
 frontend	Project Codes	项目编号	[术语统一] 术语统一：Project Code→项目编号
@@ -224,7 +218,6 @@ frontend	Uninstall stock item	卸载库存项	[术语统一] Stock Item→库存
 frontend	Variant of	变体父项	[术语统一] 按术语表统一
 frontend	View Shipment	查看配送单	[术语统一] 按术语表统一
 backend	A list of stock items must be provided	必须提供库存项列表	[术语统一] 按术语表统一
-backend	Accept a zero quantity for BOM item for part. Enables using setup quantity to define a quantity required per build, independent of build quantity	允许物料清单项的数量为零。启用后可按装配/设置数量定义单次生产所需数量，与生产总数量无关	[术语统一] 按术语表统一
 backend	Activate this plugin	启用此插件	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Active Variants Only	仅限启用的变体	[术语统一] 按术语表统一
 backend	Additional note for incoming stock items	入库库存项的附加备注	[术语统一] 按术语表统一
@@ -290,7 +283,6 @@ backend	Copy extra line items from the original order	从原始订单复制附�
 backend	Copy Extra Lines	复制附加行	[术语统一] 术语统一：Extra Line→附加行
 backend	Copy Substitute Parts	复制替代零件	[术语统一] 按术语表统一
 backend	Copy substitute parts when duplicate BOM items	复制物料清单项时同时复制替代零件	[术语统一] 按术语表统一
-backend	Courier shipping notes	快递发货备注	[术语统一] 按术语表统一
 backend	Customer order reference code	客户订单参考号	[术语统一] 按术语表统一
 backend	Customer Reference 	客户参考号	[术语统一] 按术语表统一
 backend	Customer to assign stock items	要分配库存项的客户	[术语统一] 按术语表统一
@@ -338,18 +330,15 @@ backend	Filter by parent location	按上级库位筛选	[术语统一] Location�
 backend	Filter by top-level locations	按顶级库位筛选	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	Has Shipment	有配送单	[术语统一] 按术语表统一
 backend	Hide Unavailable Stock Items	隐藏不可用的库存项	[术语统一] Stock Item→库存项：统一为“库存项”
-backend	Historical purchase order pricing overrides supplier price breaks	当存在历史采购订单价格时，将忽略供应商的价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 backend	If true, include items in child locations of the given location	若为真，则包含给定库位的所有子库位中的项目	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	In Progress	进行中	[术语统一] 按术语表统一
 backend	Include sub-locations in filtered results	在筛选结果中包含子库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
-backend	Include supplier price breaks in overall pricing calculations	将供应商的价格阶梯纳入整体价格计算	[术语统一] Price Break 统一为“价格阶梯”
 backend	Include variant pricing in overall pricing calculations	将零件变体的价格纳入整体定价计算	[术语统一] 按术语表统一
 backend	Initial Stock Location	初始化库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	Installed into assembly	已安装到装配件中	[术语统一] 按术语表统一
 backend	Installed stock items must exist in the BOM for the parent part	已安装的库存项必须存在于上级零件的物料清单中	[术语统一] Stock Item→库存项：统一为“库存项”
 backend	Internal Part is Active	内部零件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Internal Price Override	内部价格覆盖	[术语统一] 按术语表统一
-backend	Internal shipping notes	内部发货备注	[术语统一] 按术语表统一
 backend	Invalid items list provided	提供的项目列表无效	[术语统一] 按术语表统一
 backend	IPN must match regex pattern {pattern}	IPN 必须匹配正则表达式 {pattern}	[术语统一] 按术语表统一
 backend	IPN Regex	IPN 正则表达式	[术语统一] 按术语表统一
@@ -372,14 +361,9 @@ backend	Location to receive items into	项目接收库位	[术语统一] Locatio
 backend	Location type	库位类型	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	Manufacturer part matching this MPN already exists	已存在匹配此 MPN 的制造商零件	[术语统一] 按术语表统一
 backend	Mark Shipped Orders as Complete	将已发货订单标记为已完成	[术语统一] 按术语表统一
-backend	Maximum cost based on internal price breaks	基于内部价格阶梯的最高成本	[术语统一] Price Break 统一为“价格阶梯”
 backend	Maximum Sale Price	最高销售价	[术语统一] 按术语表统一
-backend	Maximum sale price based on price breaks	基于价格阶梯的最高销售价	[术语统一] 按术语表统一
-backend	Minimum cost based on internal price breaks	基于内部价格阶梯的最低成本	[术语统一] Price Break 统一为“价格阶梯”
 backend	Minimum Sale Price	最低销售价	[术语统一] 按术语表统一
-backend	Minimum sale price based on price breaks	基于价格阶梯的最低销售价	[术语统一] 按术语表统一
 backend	No shipment details provided	未提供配送单详细信息	[术语统一] 按术语表统一
-backend	Notes for shipping courier	给快递公司的发货备注	[术语统一] 按术语表统一
 backend	Number of assemblies to disassemble	待拆解装配件数量	[术语统一] 按术语表统一
 backend	Number of days stock items are considered stale before expiring	库存项在到期前多少天视为“临期”	[术语统一] 按术语表统一
 backend	Number of individual stock entries at time of stocktake	盘点时的库存项数量	[术语统一] 按术语表统一
@@ -393,21 +377,17 @@ backend	Order reference	订单编号	[术语统一] 按术语表统一
 backend	Outstanding quantity of this part scheduled to be built	此零件计划生产数量	[术语统一] 按术语表统一
 backend	Override packaging information for incoming stock items	覆盖入库库存项的包装信息	[术语统一] 按术语表统一
 backend	Packaging this stock item is stored in	存放此库存项的包装	[术语统一] 按术语表统一
-backend	Part Internal Price Break	零件内部价格阶梯	[术语统一] 按术语表统一
 backend	Part IPN (case insensitive)	零件 IPN（不区分大小写）	[术语统一] 按术语表统一
 backend	Part IPN (regex)	零件 IPN（正则表达式）	[术语统一] 按术语表统一
 backend	Part IPN contains (case insensitive)	零件 IPN 包含（不区分大小写）	[术语统一] 按术语表统一
 backend	Part is Active	零件已启用	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Part packaging	零件包装	[术语统一] 按术语表统一
-backend	Part Sale Price Break	零件销售价格阶梯	[术语统一] 按术语表统一
 backend	Part with this Name, IPN and Revision already exists.	具有此名称、IPN 和版本的零件已存在。	[术语统一] 按术语表统一
 backend	Placed	已下单	[术语统一] 按术语表统一
 backend	Plugin cannot be deleted as it is currently active	插件不能被删除，因为它当前处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Plugin cannot be uninstalled as it is currently active	插件无法卸载，因为它目前处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Plugin is not a packaged plugin	该插件不是打包插件	[术语统一] 按术语表统一
 backend	Prevent completion of shipments until items have been checked	在所有项目核对完成之前，禁止完成配送单	[术语统一] 按术语表统一
-backend	Price break quantity	价格阶梯数量	[术语统一] Price Break 统一为“价格阶梯”
-backend	Price Breaks	价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 backend	Printer Location	打印机库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	Purchase History Override	采购历史价格覆盖	[术语统一] 按术语表统一
 backend	Purchase Order Reference Pattern	采购订单编号模式	[术语统一] 按术语表统一
@@ -460,7 +440,6 @@ backend	Shipment Requires Checking	配送单需要核对	[术语统一] 按术�
 backend	Shipment tracking information	配送单跟踪信息	[术语统一] 按术语表统一
 backend	Shipped against Sales Order	依据销售订单发货	[术语统一] 按术语表统一
 backend	Shipping address for this shipment	此配送单的收货地址	[术语统一] 按术语表统一
-backend	Shipping notes for internal use	供内部使用的发货备注	[术语统一] 按术语表统一
 backend	Show full stock location in tables	在表格中显示完整库位信息	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
 backend	Show Subassemblies in BOM table	在物料清单表中显示子装配件	[术语统一] 按术语表统一
 backend	Source Build	来源生产订单	[术语统一] 按术语表统一
@@ -495,7 +474,6 @@ backend	Supplier is Active	供应商已启用	[术语统一] Active/Inactive→�
 backend	Supplier order reference code	供应商订单参考号	[术语统一] 按术语表统一
 backend	Supplier Part is Active	供应商零件处于启用状态	[术语统一] Active/Inactive→启用/停用：按术语表 G67/G68 统一
 backend	Supplier part matching this SKU already exists	已存在匹配此 SKU 的供应商零件	[术语统一] 按术语表统一
-backend	Supplier Price Break	供应商价格阶梯	[术语统一] Price Break 统一为“价格阶梯”
 backend	This BOM item is consumable (it is not tracked in build orders)	此物料清单项为消耗品（不在生产订单中跟踪）	[术语统一] 按术语表统一
 backend	This BOM item is inherited by BOMs for variant parts	此物料清单项会被变体零件的物料清单继承	[术语统一] 按术语表统一
 backend	This is an external stock location	这是一个外部库位	[术语统一] Location→库位：按术语表 G05/G06/G07 统一为“库位”
@@ -784,7 +762,6 @@ frontend	The navigation area provides quick access to different sections of the 
 frontend	The new bearer secret is only shown once	新的持有者密钥仅显示一次	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	The new client secret is only shown once	新的客户端密钥仅显示一次	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	The price is the cost of a single supplier pack, not the total cost for the specified quantity.	价格是单个供应商包装的费用，而不是指定数量的总费用。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-frontend	The quantity is the number of supplier packs which must be purchased for this price break to apply.	数量是指适用此价格阶梯时必须购买的供应商包装数。	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	The SCIM provisioning endpoint has been disabled and its secret revoked	SCIM 预配端点已禁用，其密钥已撤销	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	The type of OAuth client (confidential or public - prefer public for browser-based applications)	OAuth 客户端类型（机密或公开——基于浏览器的应用建议选择公开）	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	The type of OAuth2 grant schema to use - authorization code is recommended for most applications	要使用的 OAuth2 授权模式类型——大多数应用建议使用授权码模式	[补充未翻译] 补充原未翻译条目（msgstr 为空）
@@ -838,7 +815,6 @@ backend	A new API token '{name}' was issued for your account by {issuer}	{issuer
 backend	A SocialApp with this provider already exists	已存在使用此提供商的 SocialApp	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	A user with this email address already exists	使用此邮箱地址的用户已存在	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Actor Username	操作人用户名	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-backend	Allow Link Proof	允许链接证明	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Allow other instances to verify the server identity without revealing the instance ID	允许其他实例验证服务器身份而不泄露实例 ID	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	API Token Issued	API 令牌已签发	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	As entered by the user or action during revocation	用户输入或撤销操作时填写的内容	[补充未翻译] 补充原未翻译条目（msgstr 为空）
@@ -860,7 +836,6 @@ backend	Copy notes from the original item	从原始对象复制备注	[补充未
 backend	Copy Test Results	复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Copy test results from the original stock item	从原始库存项复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Could not convert from provided currencies to {currency}	无法将提供的货币换算为 {currency}	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-backend	Currency for this price break	此价格阶梯使用的货币	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Default destination location for received goods on new purchase orders	新建采购订单时收货的默认目标库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Default internal company	默认内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Default Receive Location	默认收货库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）

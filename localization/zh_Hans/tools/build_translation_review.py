@@ -19,7 +19,7 @@ from pathlib import Path
 
 LOCALIZATION_DIR = Path(__file__).resolve().parents[1]
 DEFAULT_PROPOSALS = (
-    LOCALIZATION_DIR / 'reviews' / 'translation-proposals-2026-12-25.json'
+    LOCALIZATION_DIR / 'reviews' / 'translation-pending-review-2026-12-25.json'
 )
 DEFAULT_HTML = LOCALIZATION_DIR / 'translation_review.html'
 
@@ -510,7 +510,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description='translation-proposals JSON -> translation_review.html')
     parser.add_argument('--proposals', type=Path, default=DEFAULT_PROPOSALS)
     parser.add_argument('-o', '--output', type=Path, default=DEFAULT_HTML)
-    parser.add_argument('--title', default='InvenTree 简体中文译文优化审阅稿（2026-12-25）')
+    parser.add_argument('--title', default='InvenTree 简体中文译文待确认项（2026-12-25）')
     args = parser.parse_args(argv)
 
     data = json.loads(args.proposals.read_text(encoding='utf-8'))

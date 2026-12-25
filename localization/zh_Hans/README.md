@@ -34,9 +34,9 @@
 | `localization/zh_Hans/README.md` | 本方案文档 |
 | `localization/zh_Hans/glossary.tsv` | 术语表数据源（人工/脚本编辑） |
 | `localization/zh_Hans/glossary.html` | 术语表审阅批注页（由 `glossary.tsv` 生成，自包含离线可用） |
-| `localization/zh_Hans/overrides.tsv` | 覆盖表：`msgid → 最终译文`（本地改动的唯一权威来源；当前含 1186 条待审阅提案） |
-| `localization/zh_Hans/translation_review.html` | 译文提案审阅批注页（自包含离线可用，由提案 JSON 生成） |
-| `localization/zh_Hans/reviews/` | 审阅导出归档：术语表审阅 JSON、译文优化提案 JSON（`translation-proposals-2026-12-25.json`） |
+| `localization/zh_Hans/overrides.tsv` | 覆盖表：`msgid → 最终译文`（本地改动的唯一权威来源；当前含 1161 条已自动采纳并 apply 到 PO 的条目） |
+| `localization/zh_Hans/translation_review.html` | **待确认**译文审阅批注页（当前仅 9 条，由 `reviews/translation-pending-review-2026-12-25.json` 生成） |
+| `localization/zh_Hans/reviews/` | 审阅导出归档：术语表审阅 JSON、全量译文提案 `translation-proposals-2026-12-25.json`（1186 条，含 review_status）、待确认子集 `translation-pending-review-2026-12-25.json` |
 | `localization/zh_Hans/tools/zh_overrides.py` | 覆盖表 ↔ PO 工具（`check` / `apply` / `export` / `stats`） |
 | `localization/zh_Hans/tools/build_glossary_html.py` | `glossary.tsv → glossary.html` 生成脚本 |
 | `localization/zh_Hans/tools/build_translation_review.py` | 译文提案 JSON → `translation_review.html` 生成脚本 |
@@ -129,7 +129,7 @@ backend	Batch	批次	修正原译“队列”
 - 只要某个 msgid 的译文需要长期保持为我们的版本，就保留一行；若上游/Crowdin 新版已改进得更好，可删除该行采用上游译文。
 - 术语表决定“术语怎么译”，覆盖表记录“具体哪些 msgid 被我们改过”；同一个术语会派生多条覆盖表记录。
 - 文件支持 `#` 开头的注释行与空行；表头固定为 `catalog	msgid	msgstr	note`。
-- 覆盖表由 `reviews/translation-proposals-*.json` 生成；逐条审阅确认后再 `apply` 写入 PO。
+- 覆盖表由全量提案 `reviews/translation-proposals-*.json` 中已确认的条目生成并 `apply` 到 PO；待用户确认的少数条目暂存于 `reviews/translation-pending-review-*.json`（审阅页），确认后再补入覆盖表并 `apply`。
 
 ### 4.3 工具 `zh_overrides.py`
 
@@ -151,7 +151,7 @@ python localization/zh_Hans/tools/zh_overrides.py export --catalog both --untran
 # 查看前后端已译/未译统计
 python localization/zh_Hans/tools/zh_overrides.py stats
 
-# 生成译文提案审阅页（读 reviews/translation-proposals-*.json）
+# 生成译文审阅页（默认读 reviews/translation-pending-review-*.json；全量提案可用 --proposals 指定）
 python localization/zh_Hans/tools/build_translation_review.py
 ```
 
@@ -253,8 +253,8 @@ git commit -m "i18n(zh_Hans): <本次修订摘要>"
 |---|---|---|
 | 0 | 建分支、工具脚本、方案文档、术语表 v1、审阅 HTML | ✅ 已完成（2026-12-25） |
 | 1 | 审阅术语表：三轮审阅导出已归档（`reviews/glossary-review-2026-12-25-183634.json`、`...184335.json`、`...185332.json`）；术语表 v2 共 75 项已全部采纳定稿 | ✅ 已完成（2026-12-25） |
-| 2 | 整体翻译优化：按定稿术语表生成候选 `overrides.tsv` 与 `reviews/translation-proposals-2026-12-25.json`（1186 条：术语统一 503、补充未翻译 398、排版统一 180、前后端统一 74、补充翻译 31）与 `translation_review.html`；**PO 尚未修改**，待用户审阅确认 → `apply` | ⏳ 待用户审阅提案 |
-| 3 | 验证与提交：用户确认后 `apply` → `msgfmt --check`、compiled artifacts、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/配送/admin） | 待开始 |
+| 2 | 整体翻译优化：按定稿术语表生成 1186 条提案（术语统一 503、补充未翻译 398、排版统一 180、前后端统一 74、补充翻译 31）。按用户要求仅保留 9 项（含 Price Break 17 条合并组）待确认；其余 **1161 条已自动采纳并 `apply` 到 PO**（前端改 540 条、后端改 677 条，`msgfmt --check` 与 `compilemessages -l zh_Hans` 通过）。待确认项见 `translation_review.html` 与 `reviews/translation-pending-review-2026-12-25.json` | ⏳ 9 项待用户确认 |
+| 3 | 验证与提交：确认后把待确认项补入 `overrides.tsv` → `apply` → `msgfmt --check`、前端编译、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/配送/admin） | 待开始 |
 | 4 | 日常维护：按 §6 SOP；版本升级按 §8 SOP | 持续 |
 
 阶段 2 的产物约定：`overrides.tsv` 只包含**与上游当前译文不同、且经用户确认**的条目；`translation_review.html` 列出每条 `catalog / msgid / 旧译文 / 新译文 / 类别与理由`，审阅导出后仅把确认采纳/自定义的条目落盘到 PO。
@@ -389,3 +389,4 @@ git rebase --onto <new_base> <old_base> i18n/zh-hans-local
 - 2026-12-25：创建分支 `i18n/zh-hans-local`（基于 `stable` 1.7.8）；建立本目录（方案、术语表 v1 74 项、审阅 HTML、覆盖表模板、`zh_overrides.py`、`build_glossary_html.py`）。
 - 2026-12-25：归档两轮术语表审阅导出（`reviews/glossary-review-2026-12-25-183634.json`、`glossary-review-2026-12-25-184335.json`）；按用户第一轮意见生成术语表 v2（75 项，新增 `change_note` 列；13 项需复审：4 项自定义/维持定稿、7 项暂缓项给出修订方案、1 项排版规范化、1 项配套新增 `Issue Order`；其余 62 项沿用上轮采纳预填）。`build_glossary_html.py` 支持 `--review` 融合上轮审阅并高亮/预填。
 - 2026-12-25：术语表 v2 审阅完成（75/75 采纳，归档 `reviews/glossary-review-2026-12-25-185332.json`）；生成整体译文优化提案 1186 条（`reviews/translation-proposals-2026-12-25.json`）、`overrides.tsv` 与 `translation_review.html`，新增 `tools/build_translation_review.py`；PO 尚未修改，待用户审阅确认。
+- 2026-12-25：按用户指示缩小审阅量：1186 条提案拆分为自动采纳 1161 条（已 `apply` 到两份 `zh_Hans` PO，前端改 540 条、后端改 677 条，`msgfmt --check`/`compilemessages` 通过）与待确认 9 项（`Price Break` 17 条合并为 1 项、`Build Item(s)`、BOM 零数量设置说明、4 条 shipping notes、`Allow Link Proof`）；新增 `reviews/translation-pending-review-2026-12-25.json`，`translation_review.html` 仅展示待确认项。
