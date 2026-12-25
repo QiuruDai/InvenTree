@@ -1931,7 +1931,7 @@ msgstr "用户"
 
 #: common/models.py:1458
 msgid "Price break quantity"
-msgstr "批发价数量"
+msgstr "价格阶梯数量"
 
 #: common/models.py:1465 company/serializers.py:357 order/models.py:2359
 #: order/models.py:3797
@@ -2960,7 +2960,7 @@ msgstr "在服务器状态信息中公开实例 ID（未认证状态下）"
 
 #: common/setting/system.py:241
 msgid "Allow Link Proof"
-msgstr ""
+msgstr "允许链接证明"
 
 #: common/setting/system.py:243
 msgid "Allow other instances to verify the server identity without revealing the instance ID"
@@ -3403,7 +3403,7 @@ msgstr "使用供应商定价"
 
 #: common/setting/system.py:618
 msgid "Include supplier price breaks in overall pricing calculations"
-msgstr "将供应商的批发价纳入整体价格计算"
+msgstr "将供应商的价格阶梯纳入整体价格计算"
 
 #: common/setting/system.py:624
 msgid "Purchase History Override"
@@ -3411,7 +3411,7 @@ msgstr "采购历史价格覆盖"
 
 #: common/setting/system.py:626
 msgid "Historical purchase order pricing overrides supplier price breaks"
-msgstr "当存在历史采购订单价格时，将忽略供应商的批发价"
+msgstr "当存在历史采购订单价格时，将忽略供应商的价格阶梯"
 
 #: common/setting/system.py:632
 msgid "Use Stock Item Pricing"
@@ -3483,7 +3483,7 @@ msgstr "允许 BOM 数量为零"
 
 #: common/setting/system.py:694
 msgid "Accept a zero quantity for BOM item for part. Enables using setup quantity to define a quantity required per build, independent of build quantity"
-msgstr "允许 BOM 物料项的数量为零。启用后可使用装配 / 设置数量定义单次构建所需用量，与构建总数量无关"
+msgstr "允许物料清单项的数量为零。启用后可使用设置数量定义单次生产所需数量，与生产总数量无关"
 
 #: common/setting/system.py:700
 msgid "Enable label printing"
@@ -4913,19 +4913,19 @@ msgstr "此地址的电子邮箱"
 
 #: company/models.py:543
 msgid "Courier shipping notes"
-msgstr "快递运单"
+msgstr "快递发货备注"
 
 #: company/models.py:544
 msgid "Notes for shipping courier"
-msgstr "运输快递注意事项"
+msgstr "给快递公司的发货备注"
 
 #: company/models.py:550
 msgid "Internal shipping notes"
-msgstr "内部装运通知单"
+msgstr "内部发货备注"
 
 #: company/models.py:551
 msgid "Shipping notes for internal use"
-msgstr "内部使用的装运通知单"
+msgstr "供内部使用的发货备注"
 
 #: company/models.py:558
 msgid "Link to address information (external)"
@@ -5061,7 +5061,7 @@ msgstr "上次更新可用性数据的日期"
 
 #: company/models.py:1118
 msgid "Supplier Price Break"
-msgstr "供应商批发价"
+msgstr "供应商价格阶梯"
 
 #: company/serializers.py:195
 msgid "Default currency used for this supplier"
@@ -5077,7 +5077,7 @@ msgstr "有库存"
 
 #: company/serializers.py:468
 msgid "Price Breaks"
-msgstr "批发价"
+msgstr "价格阶梯"
 
 #: company/serializers.py:521
 msgid "Pretty Name"
@@ -8947,7 +8947,7 @@ msgstr "最低内部价格"
 
 #: pricing/models.py:759
 msgid "Minimum cost based on internal price breaks"
-msgstr "基于内部批发价的最低成本"
+msgstr "基于内部价格阶梯的最低成本"
 
 #: pricing/models.py:765
 msgid "Maximum Internal Price"
@@ -8955,7 +8955,7 @@ msgstr "最大内部价格"
 
 #: pricing/models.py:766
 msgid "Maximum cost based on internal price breaks"
-msgstr "基于内部批发价的最高成本"
+msgstr "基于内部价格阶梯的最高成本"
 
 #: pricing/models.py:772
 msgid "Minimum Supplier Price"
@@ -9019,7 +9019,7 @@ msgstr "最低销售价"
 
 #: pricing/models.py:829
 msgid "Minimum sale price based on price breaks"
-msgstr "基于批发价的最低售出价格"
+msgstr "基于价格阶梯的最低销售价"
 
 #: pricing/models.py:835
 msgid "Maximum Sale Price"
@@ -9027,7 +9027,7 @@ msgstr "最高销售价"
 
 #: pricing/models.py:836
 msgid "Maximum sale price based on price breaks"
-msgstr "基于批发价的最大售出价格"
+msgstr "基于价格阶梯的最高销售价"
 
 #: pricing/models.py:842
 msgid "Minimum Sale Cost"
@@ -9047,15 +9047,15 @@ msgstr "历史最高售出价格"
 
 #: pricing/models.py:865
 msgid "Part Sale Price Break"
-msgstr "零件售出价格折扣"
+msgstr "零件销售价格阶梯"
 
 #: pricing/models.py:896
 msgid "Part Internal Price Break"
-msgstr "零件内部批发价"
+msgstr "零件内部价格阶梯"
 
 #: pricing/serializers.py:40 pricing/serializers.py:61
 msgid "Currency for this price break"
-msgstr ""
+msgstr "此价格阶梯使用的货币"
 
 #: pricing/serializers.py:159
 msgid "Minimum Price"

@@ -23,8 +23,8 @@
    "msgid": "Build Item",
    "old_fe": "构建项目：",
    "old_be": null,
-   "new": "生产项",
-   "note": "按术语表统一",
+   "new": "生产分配项",
+   "note": "BuildItem 是“把某批库存分配到生产订单（生产行）上”的分配记录（模型 build.models.BuildItem，API build/item/）；界面标签来自 ModelInformation.tsx 的模型类型名（审计日志/模型渲染等通用位置），不是成品/产出，也不是 BOM 行（BOM 行是 BuildLine）。原译“构建项目：/构建多个项目”不准确；建议“生产分配项”（备选：生产订单分配 / 生产用料分配）。",
    "refs": [
     "lib/enums/ModelInformation.tsx:176"
    ],
@@ -36,8 +36,8 @@
    "msgid": "Build Items",
    "old_fe": "构建多个项目",
    "old_be": null,
-   "new": "生产项",
-   "note": "按术语表统一",
+   "new": "生产分配项",
+   "note": "BuildItem 是“把某批库存分配到生产订单（生产行）上”的分配记录（模型 build.models.BuildItem，API build/item/）；界面标签来自 ModelInformation.tsx 的模型类型名（审计日志/模型渲染等通用位置），不是成品/产出，也不是 BOM 行（BOM 行是 BuildLine）。原译“构建项目：/构建多个项目”不准确；建议“生产分配项”（备选：生产订单分配 / 生产用料分配）。",
    "refs": [
     "lib/enums/ModelInformation.tsx:177"
    ],
@@ -115,11 +115,13 @@
    "old_fe": null,
    "old_be": "",
    "new": "允许链接证明",
-   "note": "补充原未翻译条目（msgstr 为空）",
+   "note": "位置：系统设置 → 服务器设置；配置键 INVENTREE_LINK_PROOF（默认开启）。作用：其他系统/实例访问本实例 API 根信息时带 ?link_nonce=xxx，服务端返回基于实例 ID 按月轮换的 HMAC 证明 link，让对方验证“是同一个实例”但不暴露实例 ID（需已设置 INVENTREE_INSTANCE_ID；关闭后不返回 link）。原为空；建议“允许链接证明”（备选：允许实例链接证明）。",
    "refs": [
     "common/setting/system.py:241"
    ],
    "id": "P0009"
   }
- ]
+ ],
+ "status": "confirmed",
+ "resolution": "用户 2026-12-25 确认“都按你的建议来”：全部按建议采纳"
 }

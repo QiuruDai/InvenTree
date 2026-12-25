@@ -371,11 +371,11 @@ msgstr "生产行项目"
 
 #: lib/enums/ModelInformation.tsx:176
 msgid "Build Item"
-msgstr "构建项目："
+msgstr "生产分配项"
 
 #: lib/enums/ModelInformation.tsx:177
 msgid "Build Items"
-msgstr "构建多个项目"
+msgstr "生产分配项"
 
 #: lib/enums/ModelInformation.tsx:182
 #: src/components/previews/models/CompanyPreview.tsx:15
@@ -9436,7 +9436,7 @@ msgstr "生产数量"
 #: src/tables/bom/BomTable.tsx:488
 #: src/tables/bom/BomTable.tsx:551
 msgid "Can Build"
-msgstr "可以创建"
+msgstr "可生产"
 
 #: src/pages/build/BuildOrderDetailsPanel.tsx:182
 msgid "Any location"
@@ -10377,21 +10377,21 @@ msgstr "柱状图"
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:182
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:212
 msgid "Add Price Break"
-msgstr "新增批发价"
+msgstr "新增价格阶梯"
 
 #: src/pages/part/pricing/PriceBreakPanel.tsx:71
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:195
 msgid "Edit Price Break"
-msgstr "编辑批发价"
+msgstr "编辑价格阶梯"
 
 #: src/pages/part/pricing/PriceBreakPanel.tsx:81
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:204
 msgid "Delete Price Break"
-msgstr "删除批发价"
+msgstr "删除价格阶梯"
 
 #: src/pages/part/pricing/PriceBreakPanel.tsx:95
 msgid "Price Break"
-msgstr "批发价"
+msgstr "价格阶梯"
 
 #: src/pages/part/pricing/PriceBreakPanel.tsx:172
 #: src/pages/part/pricing/PricingOverviewPanel.tsx:363
@@ -13537,7 +13537,7 @@ msgstr "显示订购中的供应商零件"
 
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:163
 msgid "The quantity is the number of supplier packs which must be purchased for this price break to apply."
-msgstr ""
+msgstr "数量是指适用此价格阶梯时必须购买的供应商包装数。"
 
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:166
 msgid "The price is the cost of a single supplier pack, not the total cost for the specified quantity."
