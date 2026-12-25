@@ -28,6 +28,7 @@ COLUMNS = [
     'rationale',
     'alt',
     'priority',
+    'change_note',
 ]
 
 TEMPLATE = r'''<!doctype html>
@@ -132,6 +133,35 @@ TEMPLATE = r'''<!doctype html>
   }
   .term-card.decided { border-left: 4px solid var(--accent); }
   .term-card[data-decision="defer"] { border-left: 4px solid #b08a2e; }
+  .term-card.needs-review { border-left: 4px solid #c2571a; }
+  .term-card.needs-review.decided { border-left: 4px solid var(--accent); }
+  .review-banner {
+    background: #fff8ee; border: 1px solid #f0d6ad; border-radius: var(--radius);
+    padding: 11px 14px; margin: 12px 0 4px; font-size: 13.5px;
+  }
+  .review-banner .banner-title { font-weight: 600; margin-bottom: 6px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .review-banner .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    display: inline-block; text-decoration: none; color: #6b3200;
+    background: #ffe8d6; border: 1px solid #efc89f; border-radius: 999px;
+    padding: 1px 9px; font-size: 12.5px;
+  }
+  .chip:hover { background: #ffdcc2; }
+  .v2-help {
+    background: #fff8ee; border: 1px solid #f0d6ad; border-radius: 8px;
+    padding: 8px 12px; margin: 6px 0 10px; font-size: 13.5px;
+  }
+  .prior-box {
+    background: #f7f8fa; border: 1px dashed #cfd7e0; border-radius: 7px;
+    padding: 6px 10px; margin: 7px 0; font-size: 13px; color: #3f4a57;
+  }
+  .change-note {
+    background: #fff6e8; border-left: 3px solid #d08a2e; border-radius: 4px;
+    padding: 6px 10px; margin: 7px 0; font-size: 13.5px;
+  }
+  .review-reason { color: #9a3e00; font-size: 13px; margin: 4px 0 6px; }
+  .b-needs { background: #ffe8d6; color: #9a3e00; }
+  .b-confirmed { background: var(--ok-bg); color: var(--ok-ink); }
   .term-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
   .tid { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); }
   .en { font-weight: 700; font-size: 16.5px; }
@@ -200,14 +230,16 @@ TEMPLATE = r'''<!doctype html>
 <body>
 <header class="hero">
   <h1>__TITLE__</h1>
-  <div class="subtitle">基于 <code>__BRANCH__</code>（InvenTree 1.7.8）· 共 __COUNT__ 个术语 · 数据版本 __VERSION__ · 生成于 __GENERATED_AT__</div>
+  <div class="subtitle">基于 <code>__BRANCH__</code>（InvenTree 1.7.8）· 共 __COUNT__ 个术语 · 数据版本 __VERSION__ · 生成于 __GENERATED_AT__<span id="review-meta"></span></div>
   <div class="intro">
+    <div id="v2-help"></div>
     <strong>怎么审阅：</strong>
     <ul>
       <li>每个术语在下方选择：<strong>采纳建议</strong> / <strong>维持现状</strong> / <strong>自定义译文</strong> / <strong>暂缓讨论</strong>，需要说明就写批注。</li>
       <li>批注自动保存在当前浏览器（localStorage），刷新不丢失；全部审完点右上角 <strong>导出审阅结果 (JSON)</strong> 把文件发回即可（也可导出 TSV）。</li>
       <li><strong>现状</strong>中 <code>—</code> 表示该目录没有这个 msgid 或译文为空；显示为英文原文表示未翻译。</li>
       <li>优先级：<span class="badge p-高">高</span> 影响大/明显误译，建议先看；<span class="badge p-中">中</span> 建议修订或前后端不一致；<span class="badge p-低">低</span> 大多已一致，快速确认即可。</li>
+      <li>标注 <span class="badge b-needs">本轮需复审</span> 的条目建议重点看；标注 <span class="badge b-confirmed">沿用上轮决定</span> 的条目已按你上轮审阅预填，可随时修改。</li>
       <li>本页由 <code>tools/build_glossary_html.py</code> 从 <code>glossary.tsv</code> 生成，请勿直接改 HTML；术语变更请改 TSV 后重新生成。</li>
     </ul>
     <div class="legend">
@@ -229,6 +261,7 @@ TEMPLATE = r'''<!doctype html>
       <option value="中">中优先级</option>
       <option value="低">低优先级</option>
     </select>
+    <label class="chk"><input id="only-review" type="checkbox"> 只看本轮需复审</label>
     <label class="chk"><input id="only-unreviewed" type="checkbox"> 只看未审</label>
     <label class="chk"><input id="only-nonok" type="checkbox"> 只看非一致项</label>
     <span id="progress" class="progress"></span>
@@ -244,6 +277,7 @@ TEMPLATE = r'''<!doctype html>
 </div>
 
 <div class="wrap">
+  <div id="review-banner" class="review-banner" hidden></div>
   <main id="app"></main>
   <div class="global-note">
     <h2>整体意见 / 术语表未覆盖的问题</h2>
@@ -294,11 +328,27 @@ TEMPLATE = r'''<!doctype html>
         if (parsed && typeof parsed === 'object') {
           state.items = parsed.items || {};
           state.globalNote = parsed.globalNote || '';
+          return true;
         }
       }
     } catch (e) {
       console.warn('读取本地批注失败', e);
     }
+    // 首次打开带审阅上下文的 v2 页面：对无需复审的条目预填上轮决定
+    if (DATA.review && DATA.review.used) {
+      TERMS.forEach(function (t) {
+        if (!t.needs_review && t.prior) {
+          state.items[t.id] = {
+            decision: t.prior.decision || '',
+            custom: t.prior.custom || '',
+            comment: t.prior.comment || ''
+          };
+        }
+      });
+      if (DATA.review.globalNote) state.globalNote = DATA.review.globalNote;
+      return false;
+    }
+    return false;
   }
 
   function saveState(silent) {
@@ -341,22 +391,65 @@ TEMPLATE = r'''<!doctype html>
     return cats;
   }
 
+  function priorHtml(t) {
+    if (!t.prior) return '';
+    var d = t.prior.decision;
+    var label = t.prior.decision_label || DECISION_LABEL[d] || '未审';
+    if (d === 'custom') {
+      label = '自定义译文「' + (t.prior.custom || '') + '」';
+    } else if (d === 'keep') {
+      label = '维持现状';
+    } else if (d === 'accept') {
+      label = '采纳建议';
+    } else if (d === 'defer') {
+      label = '暂缓讨论';
+    }
+    var parts = ['<strong>上轮审阅：</strong>' + esc(label)];
+    if (t.prior.comment) parts.push('批注：' + esc(t.prior.comment));
+    if (t.prior.proposal && t.prior.proposal !== t.proposal) {
+      parts.push('上轮建议：' + esc(t.prior.proposal));
+    }
+    if (t.prior.final && t.prior.final !== t.proposal) {
+      parts.push('上轮定稿：' + esc(t.prior.final));
+    }
+    return '<div class="prior-box">' + parts.join('；') + '</div>';
+  }
+
   function cardHtml(t) {
     var c = classify(t);
     var st = state.items[t.id] || { decision: '', custom: '', comment: '' };
     var checked = function (v) { return st.decision === v ? ' checked' : ''; };
     var customDisabled = st.decision === 'custom' ? '' : ' disabled';
+    var reviewBadge = '';
+    if (DATA.review && DATA.review.used) {
+      reviewBadge = t.needs_review
+        ? '<span class="badge b-needs">本轮需复审</span>'
+        : '<span class="badge b-confirmed">沿用上轮决定</span>';
+    }
+    var changeNote = '';
+    if (t.change_note) {
+      changeNote = '<div class="change-note"><strong>本轮修订说明：</strong>' + esc(t.change_note) + '</div>';
+    }
+    var reviewReason = '';
+    if (t.needs_review && t.review_reason) {
+      reviewReason = '<div class="review-reason"><strong>复审提示：</strong>' + esc(t.review_reason) + '</div>';
+    }
     return '' +
-      '<article class="term-card' + (st.decision ? ' decided' : '') + '" id="card-' + esc(t.id) + '"' +
+      '<article class="term-card' + (st.decision ? ' decided' : '') + (t.needs_review ? ' needs-review' : '') + '"' +
+        ' id="card-' + esc(t.id) + '"' +
         ' data-id="' + esc(t.id) + '" data-category="' + esc(t.category) + '"' +
         ' data-priority="' + esc(t.priority) + '" data-status="' + esc(c.cls) + '"' +
+        ' data-needs-review="' + (t.needs_review ? '1' : '0') + '"' +
         ' data-decision="' + esc(st.decision || '') + '">' +
         '<div class="term-head">' +
           '<span class="tid">' + esc(t.id) + '</span>' +
           '<span class="en">' + esc(t.en) + '</span>' +
           '<span class="badge b-' + esc(c.cls) + '">' + esc(c.text) + '</span>' +
           '<span class="badge p-' + esc(t.priority) + '">' + esc(t.priority) + '优先级</span>' +
+          reviewBadge +
         '</div>' +
+        priorHtml(t) +
+        changeNote +
         '<div class="current-grid">' +
           '<div class="current-box"><span class="k">前端现状（messages.po）</span>' + esc(t.current_fe) + '</div>' +
           '<div class="current-box"><span class="k">后端现状（django.po）</span>' + esc(t.current_be) + '</div>' +
@@ -366,6 +459,7 @@ TEMPLATE = r'''<!doctype html>
           (t.alt && t.alt !== '—' ? '<span class="alt">备选：' + esc(t.alt) + '</span>' : '') +
         '</div>' +
         '<div class="rationale"><span class="k">理由：</span>' + esc(t.rationale) + '</div>' +
+        reviewReason +
         '<div class="review-row">' +
           '<div class="opts">' +
             '<label class="opt"><input type="radio" name="decision-' + esc(t.id) + '" value="accept"' + checked('accept') + '> 采纳建议</label>' +
@@ -378,6 +472,44 @@ TEMPLATE = r'''<!doctype html>
         '</div>' +
         '<textarea class="comment" data-id="' + esc(t.id) + '" placeholder="批注（可选）">' + esc(st.comment) + '</textarea>' +
       '</article>';
+  }
+
+  function renderReviewMeta() {
+    if (!DATA.review || !DATA.review.used) return;
+    var reviewTerms = TERMS.filter(function (t) { return t.needs_review; });
+    var confirmed = TERMS.length - reviewTerms.length;
+    var meta = $('#review-meta');
+    if (meta) {
+      var when = (DATA.review.exportedAt || '').slice(0, 16).replace('T', ' ');
+      meta.textContent = ' · 已融合 ' + when + ' 的审阅意见';
+    }
+    var help = $('#v2-help');
+    if (help) {
+      help.className = 'v2-help';
+      help.innerHTML = '<strong>本轮修订稿说明：</strong>共 ' + TERMS.length + ' 项，其中 <strong>' +
+        reviewTerms.length + ' 项需复审</strong>（橙色左边框 + <span class="badge b-needs">本轮需复审</span>，见下方汇总），其余 ' +
+        confirmed + ' 项沿用你上轮的决定并已预填，可随时修改；无异议时直接导出即可。';
+    }
+    var banner = $('#review-banner');
+    if (banner) {
+      banner.hidden = false;
+      var html = '<div class="banner-title">本轮需复审 ' + reviewTerms.length + ' 项' +
+        '<button id="btn-show-review" type="button">只看本轮需复审</button></div><div class="chips">';
+      reviewTerms.forEach(function (t) {
+        html += '<a class="chip" href="#card-' + esc(t.id) + '" title="' + esc(t.review_reason) + '">' +
+          esc(t.id) + ' · ' + esc(t.en) + '</a>';
+      });
+      html += '</div>';
+      banner.innerHTML = html;
+      var btn = $('#btn-show-review');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          $('#only-review').checked = true;
+          applyFilters();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    }
   }
 
   function render() {
@@ -396,6 +528,7 @@ TEMPLATE = r'''<!doctype html>
     labels().forEach(function (cat) { opts += '<option value="' + esc(cat) + '">' + esc(cat) + '</option>'; });
     sel.innerHTML = opts;
     $('#global-note').value = state.globalNote || '';
+    renderReviewMeta();
     updateProgress();
     applyFilters();
   }
@@ -424,6 +557,7 @@ TEMPLATE = r'''<!doctype html>
     var q = ($('#search').value || '').trim().toLowerCase();
     var cat = $('#filter-category').value;
     var pri = $('#filter-priority').value;
+    var onlyReview = $('#only-review').checked;
     var onlyUnreviewed = $('#only-unreviewed').checked;
     var onlyNonOk = $('#only-nonok').checked;
     var visible = 0;
@@ -432,12 +566,13 @@ TEMPLATE = r'''<!doctype html>
       var card = document.getElementById('card-' + t.id);
       if (!card) return;
       var st = state.items[t.id] || {};
-      var hay = [t.id, t.en, t.current_fe, t.current_be, t.context, t.proposal, t.rationale, t.alt]
+      var hay = [t.id, t.en, t.current_fe, t.current_be, t.context, t.proposal, t.rationale, t.alt, t.change_note]
         .join(' ').toLowerCase();
       var match = true;
       if (q && hay.indexOf(q) === -1) match = false;
       if (cat && t.category !== cat) match = false;
       if (pri && t.priority !== pri) match = false;
+      if (onlyReview && !t.needs_review) match = false;
       if (onlyUnreviewed && st.decision) match = false;
       if (onlyNonOk && card.getAttribute('data-status') === 'ok') match = false;
       card.hidden = !match;
@@ -595,7 +730,7 @@ TEMPLATE = r'''<!doctype html>
         importJsonFile(el.files[0]);
         el.value = '';
       } else if (el.id === 'filter-category' || el.id === 'filter-priority' ||
-                 el.id === 'only-unreviewed' || el.id === 'only-nonok') {
+                 el.id === 'only-review' || el.id === 'only-unreviewed' || el.id === 'only-nonok') {
         applyFilters();
       }
     });
@@ -662,10 +797,14 @@ TEMPLATE = r'''<!doctype html>
     });
   }
 
-  loadState();
+  var hadSaved = loadState();
   render();
   bindEvents();
-  $('#saved').textContent = '批注自动保存在本浏览器（localStorage）';
+  if (!hadSaved && DATA.review && DATA.review.used) {
+    saveState();
+  } else {
+    $('#saved').textContent = '批注自动保存在本浏览器（localStorage）';
+  }
 })();
 </script>
 </body>
@@ -694,19 +833,95 @@ def load_tsv(path: Path) -> list[dict[str, str]]:
     return terms
 
 
+def load_review(path: Path) -> dict:
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(data, dict) or 'items' not in data:
+        raise SystemExit(f'{path}: 不是有效的审阅导出 JSON（缺少 items）')
+    return data
+
+
+def enrich_with_prior(terms: list[dict[str, str]], review: dict | None) -> dict:
+    """把上一轮审阅导出叠加到术语上，计算每项是否需要本轮复审。"""
+    if not review:
+        for t in terms:
+            t['prior'] = None
+            t['needs_review'] = False
+            t['review_reason'] = ''
+        return {'used': False}
+
+    prior_items = {it['id']: it for it in review.get('items', []) if isinstance(it, dict) and it.get('id')}
+    for t in terms:
+        p = prior_items.get(t['id'])
+        if p is None:
+            t['prior'] = None
+            t['needs_review'] = True
+            t['review_reason'] = '新增术语，请复审'
+            continue
+        t['prior'] = {
+            'decision': p.get('decision', 'unreviewed'),
+            'decision_label': p.get('decision_label', ''),
+            'custom': p.get('custom', ''),
+            'comment': p.get('comment', ''),
+            'final': p.get('final', ''),
+            'proposal': p.get('proposal', ''),
+        }
+        decision = t['prior']['decision']
+        prop_changed = t['proposal'] != t['prior']['proposal']
+        final_differs = (t['prior']['final'] or '') != t['proposal']
+        if decision in ('defer', 'unreviewed'):
+            needs_review = True
+            review_reason = (
+                '上轮暂缓，本轮已修订方案，请复审'
+                if prop_changed
+                else '上轮暂缓，请复审确认（理由/备选已补充）'
+            )
+        elif prop_changed or final_differs:
+            needs_review = True
+            if decision in ('custom', 'keep') and t['proposal'] == t['prior']['final']:
+                review_reason = f'已按你的意见更新为「{t["proposal"]}」，请确认'
+            elif decision in ('custom', 'keep'):
+                review_reason = '已按你的自定义译文并结合统一排版规范调整，请确认'
+            else:
+                review_reason = '建议译文有修订，请复审'
+        else:
+            needs_review = False
+            review_reason = ''
+        t['needs_review'] = needs_review
+        t['review_reason'] = review_reason
+
+    return {
+        'used': True,
+        'source': review.get('source', ''),
+        'exportedAt': review.get('exportedAt', ''),
+        'glossaryVersion': review.get('glossaryVersion', ''),
+        'globalNote': review.get('globalNote', ''),
+        'needsReviewCount': sum(1 for t in terms if t['needs_review']),
+        'confirmedCount': sum(1 for t in terms if not t['needs_review']),
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description='glossary.tsv -> glossary.html（自包含审阅页）')
     parser.add_argument('--tsv', type=Path, default=DEFAULT_TSV)
     parser.add_argument('-o', '--output', type=Path, default=DEFAULT_HTML)
-    parser.add_argument('--title', default='InvenTree 简体中文术语表 · 审阅稿 v1')
+    parser.add_argument(
+        '--review',
+        type=Path,
+        default=None,
+        help='上一轮审阅导出的 JSON（如 localization/zh_Hans/reviews/glossary-review-*.json）',
+    )
+    parser.add_argument('--title', default='InvenTree 简体中文术语表 · 审阅稿 v2')
     parser.add_argument('--branch', default='i18n/zh-hans-local（stable 1.7.8）')
     args = parser.parse_args(argv)
 
     terms = load_tsv(args.tsv)
+    review = load_review(args.review) if args.review else None
+    review_meta = enrich_with_prior(terms, review)
     version = hashlib.sha1(args.tsv.read_bytes()).hexdigest()[:10]
     data = {
         'version': version,
         'generatedAt': datetime.now().isoformat(timespec='seconds'),
+        'review': review_meta,
         'terms': terms,
     }
     data_json = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
@@ -719,7 +934,13 @@ def main(argv: list[str] | None = None) -> int:
         .replace('__DATA_JSON__', data_json)
     )
     args.output.write_text(html, encoding='utf-8')
-    print(f'已生成 {args.output}（{len(terms)} 个术语，数据版本 {version}）')
+    extra = ''
+    if review_meta.get('used'):
+        extra = (
+            f'；需复审 {review_meta["needsReviewCount"]} 项，'
+            f'沿用上轮决定 {review_meta["confirmedCount"]} 项'
+        )
+    print(f'已生成 {args.output}（{len(terms)} 个术语，数据版本 {version}{extra}）')
     return 0
 
 

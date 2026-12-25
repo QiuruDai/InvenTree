@@ -79,18 +79,26 @@
 | `context` | 实际含义与使用场景（InvenTree 里指什么、出现在哪） |
 | `proposal` | 建议译文 |
 | `rationale` | 修订理由 |
-| `alt` | 备选译法 |
+| `alt` | 备选译法（不含“备选：”前缀，页面会自动加） |
 | `priority` | `高` / `中` / `低` 审阅优先级 |
+| `change_note` | 本轮相对上轮审阅的修订说明（仅需复审的条目填写；空表示沿用上轮决定） |
 
 **审阅方式**：浏览器打开 `glossary.html`（离线可用）：
 
 - 每项选择「采纳建议 / 维持现状 / 自定义译文 / 暂缓讨论」并填写批注；自动保存到浏览器 localStorage。
 - 右上角「一致项标为采纳」可批量处理「现状符合建议」的条目。
-- 审完点「导出审阅结果 (JSON)」把文件交回；导入 JSON 可恢复继续审。
-- **不要直接改 `glossary.html`**；改 `glossary.tsv` 后重新生成：
+- 审完点「导出审阅结果 (JSON)」把文件交回；导入 JSON 可恢复继续审。每轮导出的原始 JSON 归档到 `localization/zh_Hans/reviews/`。
+- 修订稿（v2+）会把上一轮审阅 JSON 传入生成脚本：页面顶部汇总「本轮需复审」条目（橙色左边框 + 徽标），其余条目沿用上轮决定并预填、可随时修改；每条会显示「上轮审阅」「本轮修订说明」。
+- **不要直接改 `glossary.html`**；改 `glossary.tsv` 后重新生成（按需传 `--review` 传入上一轮审阅导出文件）：
 
 ```bash
+# 首次/无审阅上下文（v1 样式）
 python localization/zh_Hans/tools/build_glossary_html.py
+
+# 修订稿（v2+）：融合上一轮审阅，高亮需复审项并预填其余项
+python localization/zh_Hans/tools/build_glossary_html.py \
+  --review localization/zh_Hans/reviews/glossary-review-2026-12-25-184335.json \
+  --title "InvenTree 简体中文术语表 · 审阅稿 v2"
 ```
 
 ### 4.2 覆盖表 `overrides.tsv`
@@ -237,9 +245,9 @@ git commit -m "i18n(zh_Hans): <本次修订摘要>"
 | 阶段 | 内容 | 状态 |
 |---|---|---|
 | 0 | 建分支、工具脚本、方案文档、术语表 v1、审阅 HTML | ✅ 已完成（2026-12-25） |
-| 1 | 审阅术语表：用户在 `glossary.html` 批注并导出 JSON → 定稿 `glossary.tsv`（归档审阅结果到 `localization/zh_Hans/reviews/`） | ⏳ 待用户审阅 |
+| 1 | 审阅术语表：第一轮 74 项已全部审阅（62 采纳 / 4 自定义 / 1 维持 / 7 暂缓，原始导出见 `reviews/glossary-review-2026-12-25-183634.json` 与 `glossary-review-2026-12-25-184335.json`）；按意见修订并加入 1 项配套术语后生成 **v2 审阅稿 75 项**（13 项需复审、62 项沿用预填） | ⏳ v2 待用户复审 |
 | 2 | 整体翻译优化：按定稿术语表扫描两份 PO（术语相关短语、前后端不一致、误译、未翻译 410 条），生成候选 `overrides.tsv` 与译文审阅页 → 用户审阅确认 → `apply` | 待开始 |
-| 3 | 验证与提交：`msgfmt --check`、compiled artifacts、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/发货/admin） | 待开始 |
+| 3 | 验证与提交：`msgfmt --check`、compiled artifacts、dev 冒烟（零件/库存/采购/销售/生产/退货/调拨/配送/admin） | 待开始 |
 | 4 | 日常维护：按 §6 SOP；版本升级按 §8 SOP | 持续 |
 
 阶段 2 的产物约定：`overrides.tsv` 只包含**与上游当前译文不同、且经用户确认**的条目；审阅页会列出每条 `catalog / msgid / 旧译文 / 新译文 / 理由`，确认后再 `apply` 并提交 PO。
@@ -372,3 +380,4 @@ git rebase --onto <new_base> <old_base> i18n/zh-hans-local
 ## 11. 变更记录
 
 - 2026-12-25：创建分支 `i18n/zh-hans-local`（基于 `stable` 1.7.8）；建立本目录（方案、术语表 v1 74 项、审阅 HTML、覆盖表模板、`zh_overrides.py`、`build_glossary_html.py`）。
+- 2026-12-25：归档两轮术语表审阅导出（`reviews/glossary-review-2026-12-25-183634.json`、`glossary-review-2026-12-25-184335.json`）；按用户第一轮意见生成术语表 v2（75 项，新增 `change_note` 列；13 项需复审：4 项自定义/维持定稿、7 项暂缓项给出修订方案、1 项排版规范化、1 项配套新增 `Issue Order`；其余 62 项沿用上轮采纳预填）。`build_glossary_html.py` 支持 `--review` 融合上轮审阅并高亮/预填。
