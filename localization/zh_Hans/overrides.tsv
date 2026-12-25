@@ -1,0 +1,10 @@
+# 本地简体中文翻译覆盖表
+# 列：catalog	msgid	msgstr	note
+#   catalog: frontend | backend | both（同一 msgid 在两个 PO 都存在时用 both）
+#   msgid:   PO 里的英文原文（区分大小写，必须与 PO 中完全一致）
+#   msgstr:  目标中文译文；\n、\t、\\ 需转义
+#   note:    备注（不参与写入）
+# 以 # 开头的行和空行会被忽略。改完执行：
+#   python localization/zh_Hans/tools/zh_overrides.py check
+#   python localization/zh_Hans/tools/zh_overrides.py apply
+catalog	msgid	msgstr	note
