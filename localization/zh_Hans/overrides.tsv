@@ -1,4 +1,4 @@
-# 本地简体中文翻译覆盖表（由 translation-proposals-2026-12-25.json 生成；1186 条均已确认）
+# 本地简体中文翻译覆盖表（含已确认的核心与插件术语修订）
 # 列：catalog	msgid	msgstr	note
 #   catalog: frontend | backend | both
 #   msgid:   PO 里的英文原文（区分大小写）
@@ -189,7 +189,6 @@ frontend	Show items which have a stocktake date	仅显示具有盘点日期的�
 frontend	Show items with stock on order	显示有订购中库存的项目	[术语统一] 按术语表统一
 frontend	Show locked assemblies	显示锁定的装配件	[术语统一] 按术语表统一
 frontend	Show orders with an assigned project code	显示已分配项目编号的订单	[术语统一] 术语统一：Project Code→项目编号
-frontend	Show pending orders	显示待下达订单	[术语统一] 按术语表统一
 frontend	Show results for installed stock items	显示已安装库存项的结果	[术语统一] Stock Item→库存项：统一为“库存项”
 frontend	Show shipments which have been checked	显示已核对的配送单	[术语统一] 按术语表统一
 frontend	Show shipments which have been delivered	显示已送达的配送单	[术语统一] 按术语表统一
@@ -526,7 +525,7 @@ both	Consumed By	消耗方	[前后端统一] 前后端同一 msgid 译文统一
 both	Context	上下文	[前后端统一] 前后端同一 msgid 译文统一
 both	Creation Date	创建日期	[前后端统一] 前后端同一 msgid 译文统一
 both	Custom States	自定义状态	[前后端统一] 前后端同一 msgid 译文统一
-both	Default Currency	默认货币	[前后端统一] 前后端同一 msgid 译文统一
+both	Default Currency	默认币种	[术语统一] 核心及插件简中术语表
 both	Default Expiry	默认有效期	[前后端统一] 前后端同一 msgid 译文统一
 both	Email	邮箱	[前后端统一] 前后端同一 msgid 译文统一
 both	Email Messages	电子邮件消息	[前后端统一] 前后端同一 msgid 译文统一
@@ -802,7 +801,6 @@ frontend	This shipment has been checked	此配送单已核对	[补充未翻译] 
 frontend	This shipment has been delivered	此配送单已送达	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	This shipment has been sent	此配送单已发货	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	This shipment has not been checked	此配送单尚未核对	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-frontend	This shipment has not yet been sent	此配送单尚未发货	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	This stock item has passed its expiry date	此库存项已超过有效期	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	This stock item is approaching its expiry date	此库存项即将到达有效期	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 frontend	This stock item is currently being built	此库存项正在生产中	[补充未翻译] 补充原未翻译条目（msgstr 为空）
@@ -859,8 +857,8 @@ backend	Copy initial data from another stock item	从其他库存项复制初始
 backend	Copy notes from the original item	从原始对象复制备注	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Copy Test Results	复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Copy test results from the original stock item	从原始库存项复制测试结果	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-backend	Could not convert from provided currencies to {currency}	无法将提供的货币换算为 {currency}	[补充未翻译] 补充原未翻译条目（msgstr 为空）
-backend	Currency for this price break	此价格阶梯使用的货币	[补充未翻译] 补充原未翻译条目（msgstr 为空）
+backend	Could not convert from provided currencies to {currency}	无法将提供的币种换算为 {currency}	[术语统一] 核心及插件简中术语表
+backend	Currency for this price break	此价格阶梯使用的币种	[术语统一] 核心及插件简中术语表
 backend	Default destination location for received goods on new purchase orders	新建采购订单时收货的默认目标库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Default internal company	默认内部公司	[补充未翻译] 补充原未翻译条目（msgstr 为空）
 backend	Default Receive Location	默认收货库位	[补充未翻译] 补充原未翻译条目（msgstr 为空）
@@ -1068,7 +1066,7 @@ backend	Build order {build} requires additional stock	生产订单 {build} 需�
 backend	Can this part be sold to customers?	此零件可以销售给客户吗？	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	Cannot make a revision of a template part	无法对模板零件进行修订	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	Copy parameter templates from selected part category	从选择的零件复制参数模板	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
-backend	Currency for this order (leave blank to use company default)	此订单的货币（留空以使用公司默认值）	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Currency for this order (leave blank to use company default)	此订单的币种（留空以使用公司默认值）	[术语统一] 核心及插件简中术语表
 backend	Customize the prefix used for short barcodes, may be useful for environments with multiple InvenTree instances	自定义用于短条形码的前缀，可能对有多个 InvenTree 实例的环境有用。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	Debug mode	Debug 模式	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	Disabled: The full category path is displayed as a hover tooltip. Enabled: The full category path is displayed as plain text.	禁用时：完整分类路径以悬停提示框形式显示。启用时：完整分类路径以纯文本形式显示。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
@@ -1192,3 +1190,41 @@ backend	You have 1 stock item approaching its expiry date	您有 1 个库存项�
 backend	You have been logged out from InvenTree.	您已从 InvenTree 注销。	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	You have {item_count} stock items approaching their expiry dates	您有 {item_count} 个库存项即将到期	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
 backend	{days_until_expiry} days	{days_until_expiry} 天	[排版统一] 统一全角标点、括号与中英文/占位符空格；修正常见错字（模板/账户/登录）
+backend	Convert Currency	币种换算	[术语统一] 核心及插件简中术语表
+backend	Convert item value to base currency when receiving stock	收货时将物料价值折算为基准币种	[术语统一] 核心及插件简中术语表
+backend	Currency Update Interval	汇率更新间隔	[术语统一] 核心及插件简中术语表
+backend	Currency update plugin to use	使用汇率更新插件	[术语统一] 核心及插件简中术语表
+backend	Currency used to cache pricing calculations	用于缓存定价计算的币种	[术语统一] 核心及插件简中术语表
+backend	Default currency exchange integration	默认汇率集成	[术语统一] 核心及插件简中术语表
+backend	Default currency used for this company	此公司使用的默认币种	[术语统一] 核心及插件简中术语表
+backend	Default currency used for this supplier	此供应商使用的默认币种	[术语统一] 核心及插件简中术语表
+backend	Duplicate currency code	重复的币种代码	[术语统一] 核心及插件简中术语表
+backend	Invalid currency code	无效的币种代码	[术语统一] 核心及插件简中术语表
+backend	InvenTree Currency Exchange	InvenTree 汇率服务	[术语统一] 核心及插件简中术语表
+backend	Items Received	已接收	[术语统一] 核心及插件简中术语表
+backend	Line price currency	行价格币种	[术语统一] 核心及插件简中术语表
+backend	List of supported currency codes	支持的币种代码列表	[术语统一] 核心及插件简中术语表
+backend	Maximum price currency	最高价格币种	[术语统一] 核心及插件简中术语表
+backend	Minimum price currency	最低价格币种	[术语统一] 核心及插件简中术语表
+backend	No valid currency codes provided	未提供有效的币种代码	[术语统一] 核心及插件简中术语表
+backend	Not a valid currency code	无效的币种代码	[术语统一] 核心及插件简中术语表
+backend	Number of items received	已接收的物料数量	[术语统一] 核心及插件简中术语表
+backend	Purchase currency of this stock item	购买此库存项的币种	[术语统一] 核心及插件简中术语表
+backend	Purchase price currency	购买价格币种	[术语统一] 核心及插件简中术语表
+backend	Sale price currency	售出价格币种	[术语统一] 核心及插件简中术语表
+backend	Sample currency exchange plugin	汇率插件示例	[术语统一] 核心及插件简中术语表
+backend	Select base currency for pricing calculations	系统价格计算使用的基准币种	[术语统一] 核心及插件简中术语表
+backend	Select currency from available options	从可用选项中选择币种	[术语统一] 核心及插件简中术语表
+both	Currency	币种	[术语统一] 核心及插件简中术语表
+both	Order Currency	订单币种	[术语统一] 核心及插件简中术语表
+both	Pack Quantity	每包数量	[术语统一] 核心及插件简中术语表
+both	Tracking Number	物流单号	[术语统一] 核心及插件简中术语表
+frontend	Base currency	基准币种	[术语统一] 核心及插件简中术语表
+frontend	Receive Items	收货	[术语统一] 核心及插件简中术语表
+frontend	Receive items	收货	[术语统一] 核心及插件简中术语表
+frontend	Refresh currency exchange rates	刷新汇率	[术语统一] 核心及插件简中术语表
+frontend	Transfer Order Line Items	调拨单行项目	[术语统一] 核心及插件简中术语表
+backend	Edit Completed Transfer Orders	编辑已完成的调拨单	[术语统一] 调拨设置采用调拨单
+backend	Allow editing of transfer orders after they have been completed	允许编辑已完成的调拨单	[术语统一] 调拨设置采用调拨单
+frontend	Show pending orders	显示待下达订单	[术语统一] 按术语表统一
+frontend	This shipment has not yet been sent	此配送单尚未发货	[补充未翻译] 补充原未翻译条目（msgstr 为空）

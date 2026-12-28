@@ -524,7 +524,7 @@ msgstr "调拨单行项目"
 
 #: lib/enums/ModelInformation.tsx:263
 msgid "Transfer Order Line Items"
-msgstr "调拨单行明细"
+msgstr "调拨单行项目"
 
 #: lib/enums/ModelInformation.tsx:268
 #: src/tables/company/AddressTable.tsx:52
@@ -4250,7 +4250,7 @@ msgstr "发货日期"
 #: src/components/tables/ColumnRenderers.tsx:799
 #: src/pages/Index/Settings/AdminCenter/CurrencyManagementPanel.tsx:28
 msgid "Currency"
-msgstr "货币"
+msgstr "币种"
 
 #: src/components/tables/ColumnRenderers.tsx:813
 #: src/pages/part/pricing/BomPricingPanel.tsx:61
@@ -6369,7 +6369,7 @@ msgstr "物料已收货"
 
 #: src/forms/ReturnOrderForms.tsx:257
 msgid "Receive Items"
-msgstr "接收物品"
+msgstr "收货"
 
 #: src/forms/ReturnOrderForms.tsx:264
 msgid "Item received into stock"
@@ -8225,7 +8225,7 @@ msgstr "汇率更新错误"
 
 #: src/pages/Index/Settings/AdminCenter/CurrencyManagementPanel.tsx:63
 msgid "Refresh currency exchange rates"
-msgstr "刷新货币汇率"
+msgstr "刷新汇率"
 
 #: src/pages/Index/Settings/AdminCenter/CurrencyManagementPanel.tsx:99
 msgid "Last fetched"
@@ -8233,7 +8233,7 @@ msgstr "上次获取时间"
 
 #: src/pages/Index/Settings/AdminCenter/CurrencyManagementPanel.tsx:100
 msgid "Base currency"
-msgstr "基准货币"
+msgstr "基准币种"
 
 #: src/pages/Index/Settings/AdminCenter/EmailManagementPanel.tsx:13
 msgid "Email Messages"
@@ -9525,7 +9525,7 @@ msgstr "税号"
 
 #: src/pages/company/CompanyDetailsPanel.tsx:67
 msgid "Default Currency"
-msgstr "默认货币"
+msgstr "默认币种"
 
 #: src/pages/company/CompanyDetailsPanel.tsx:84
 #: src/pages/company/CustomerDetail.tsx:8
@@ -9670,7 +9670,7 @@ msgstr "未完成采购订单的订购数量"
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:240
 #: src/tables/purchasing/SupplierPartTable.tsx:181
 msgid "Pack Quantity"
-msgstr "包装数量"
+msgstr "每包数量"
 
 #: src/pages/company/SupplierPartDetailsPanel.tsx:158
 msgid "Supplier Availability"
@@ -10631,7 +10631,7 @@ msgstr "未指定"
 #: src/pages/sales/ReturnOrderDetailsPanel.tsx:106
 #: src/pages/sales/SalesOrderDetailsPanel.tsx:110
 msgid "Order Currency"
-msgstr "订单货币"
+msgstr "订单币种"
 
 #: src/pages/purchasing/PurchaseOrderDetailsPanel.tsx:135
 #: src/pages/sales/ReturnOrderDetailsPanel.tsx:113
@@ -10855,7 +10855,7 @@ msgstr "配送单编号"
 
 #: src/pages/sales/SalesOrderShipmentDetailsPanel.tsx:100
 msgid "Tracking Number"
-msgstr "跟踪单号"
+msgstr "物流单号"
 
 #: src/pages/sales/SalesOrderShipmentDetailsPanel.tsx:108
 msgid "Invoice Number"
@@ -13481,7 +13481,7 @@ msgstr "接收这行项目"
 
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:426
 msgid "Receive items"
-msgstr "收到项目"
+msgstr "收货"
 
 #: src/tables/purchasing/SupplierPartTable.tsx:172
 msgid "Base units"

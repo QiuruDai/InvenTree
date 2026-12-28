@@ -2,7 +2,7 @@
 
 - 维护分支：`i18n/zh-hans-local`（基于 `stable` = InvenTree 1.7.8，基线提交 `9a6029a04`）
 - 范围：**仅本地自用**，只改简体中文（`zh_Hans`）译文；暂不提交上游
-- 最后更新：2026-12-25
+- 最后更新：2026-12-28
 
 本分支只做翻译相关改动：两个 `zh_Hans` PO 文件 + 本目录（`localization/zh_Hans/`）下的术语表、覆盖表、工具与文档。**不修改任何业务代码、模型、迁移、前端组件。**
 
@@ -386,6 +386,7 @@ git rebase --onto <new_base> <old_base> i18n/zh-hans-local
 
 ## 11. 变更记录
 
+- 2026-12-28：更新核心简中术语表和覆盖表，统一币种、物流单号、每包数量等表述。核心前后端沿用 Pending「待下达」、Complete「完成」、Received「已接收」、On Order「订购中」。核心只修改两个简中 PO 的译文。插件用语见 [插件术语表](../../../plugins/插件术语表.md)。
 - 2026-12-25：创建分支 `i18n/zh-hans-local`（基于 `stable` 1.7.8）；建立本目录（方案、术语表 v1 74 项、审阅 HTML、覆盖表模板、`zh_overrides.py`、`build_glossary_html.py`）。
 - 2026-12-25：归档两轮术语表审阅导出（`reviews/glossary-review-2026-12-25-183634.json`、`glossary-review-2026-12-25-184335.json`）；按用户第一轮意见生成术语表 v2（75 项，新增 `change_note` 列；13 项需复审：4 项自定义/维持定稿、7 项暂缓项给出修订方案、1 项排版规范化、1 项配套新增 `Issue Order`；其余 62 项沿用上轮采纳预填）。`build_glossary_html.py` 支持 `--review` 融合上轮审阅并高亮/预填。
 - 2026-12-25：术语表 v2 审阅完成（75/75 采纳，归档 `reviews/glossary-review-2026-12-25-185332.json`）；生成整体译文优化提案 1186 条（`reviews/translation-proposals-2026-12-25.json`）、`overrides.tsv` 与 `translation_review.html`，新增 `tools/build_translation_review.py`；PO 尚未修改，待用户审阅确认。

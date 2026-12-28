@@ -353,11 +353,11 @@ msgstr "必须是有效数字"
 
 #: InvenTree/serializers.py:625 company/models.py:260 pricing/models.py:713
 msgid "Currency"
-msgstr "货币"
+msgstr "币种"
 
 #: InvenTree/serializers.py:628 pricing/serializers.py:67
 msgid "Select currency from available options"
-msgstr "从可用选项中选择货币"
+msgstr "从可用选项中选择币种"
 
 #: InvenTree/serializers.py:974
 msgid "This field may not be null."
@@ -597,7 +597,7 @@ msgstr "无效的物理单位"
 
 #: InvenTree/validators.py:49
 msgid "Not a valid currency code"
-msgstr "无效的货币代码"
+msgstr "无效的币种代码"
 
 #: audit/api.py:91 audit/serializers.py:107 common/serializers.py:841
 #: common/serializers.py:997 common/serializers.py:1043
@@ -1820,15 +1820,15 @@ msgstr "无法重新生成内置的默认 OIDC 客户端密钥。"
 
 #: common/currency.py:135
 msgid "Invalid currency code"
-msgstr "无效的货币代码"
+msgstr "无效的币种代码"
 
 #: common/currency.py:137
 msgid "Duplicate currency code"
-msgstr "重复的货币代码"
+msgstr "重复的币种代码"
 
 #: common/currency.py:142
 msgid "No valid currency codes provided"
-msgstr "未提供有效的货币代码"
+msgstr "未提供有效的币种代码"
 
 #: common/currency.py:159
 msgid "No plugin"
@@ -2767,7 +2767,7 @@ msgstr "分配给您的订单已取消"
 #: common/test_notifications.py:137 common/test_notifications.py:161
 #: order/api.py:591
 msgid "Items Received"
-msgstr "收到的物品"
+msgstr "已接收"
 
 #: common/notifications.py:75 common/test_notifications.py:83
 #: common/test_notifications.py:139 common/test_notifications.py:162
@@ -3032,11 +3032,11 @@ msgstr "服务器实例的基准 URL"
 
 #: common/setting/system.py:300
 msgid "Default Currency"
-msgstr "默认货币"
+msgstr "默认币种"
 
 #: common/setting/system.py:301
 msgid "Select base currency for pricing calculations"
-msgstr "系统价格计算使用的基准货币"
+msgstr "系统价格计算使用的基准币种"
 
 #: common/setting/system.py:307
 msgid "Supported Currencies"
@@ -3044,11 +3044,11 @@ msgstr "支持币种"
 
 #: common/setting/system.py:308
 msgid "List of supported currency codes"
-msgstr "支持的货币代码列表"
+msgstr "支持的币种代码列表"
 
 #: common/setting/system.py:314
 msgid "Currency Update Interval"
-msgstr "货币更新间隔时间"
+msgstr "汇率更新间隔"
 
 #: common/setting/system.py:315
 msgid "How often to update exchange rates (set to zero to disable)"
@@ -3070,7 +3070,7 @@ msgstr "币种更新插件"
 
 #: common/setting/system.py:322
 msgid "Currency update plugin to use"
-msgstr "使用货币更新插件"
+msgstr "使用汇率更新插件"
 
 #: common/setting/system.py:327
 msgid "Upload Size Limit"
@@ -3828,11 +3828,11 @@ msgstr "生成调拨单编号字段所需的编码格式模板"
 
 #: common/setting/system.py:1009
 msgid "Edit Completed Transfer Orders"
-msgstr "编辑已完成的调拨订单"
+msgstr "编辑已完成的调拨单"
 
 #: common/setting/system.py:1011
 msgid "Allow editing of transfer orders after they have been completed"
-msgstr "允许在调拨订单完成后对其进行编辑"
+msgstr "允许编辑已完成的调拨单"
 
 #: common/setting/system.py:1017
 msgid "Block Incomplete Item Tests"
@@ -3860,11 +3860,11 @@ msgstr "允许在采购订单发货或完成后编辑采购订单"
 
 #: common/setting/system.py:1047
 msgid "Convert Currency"
-msgstr "货币转换"
+msgstr "币种换算"
 
 #: common/setting/system.py:1048
 msgid "Convert item value to base currency when receiving stock"
-msgstr "收货时将物料价值折算为基准货币"
+msgstr "收货时将物料价值折算为基准币种"
 
 #: common/setting/system.py:1053
 msgid "Auto Complete Purchase Orders"
@@ -4821,7 +4821,7 @@ msgstr "此公司是否代表您自己的组织？"
 
 #: company/models.py:263
 msgid "Default currency used for this company"
-msgstr "此公司使用的默认货币"
+msgstr "此公司使用的默认币种"
 
 #: company/models.py:270
 msgid "Tax ID"
@@ -5033,7 +5033,7 @@ msgstr "零件包装"
 
 #: company/models.py:944
 msgid "Pack Quantity"
-msgstr "包装数量"
+msgstr "每包数量"
 
 #: company/models.py:946
 msgid "Total quantity supplied in a single pack. Leave empty for single items."
@@ -5065,7 +5065,7 @@ msgstr "供应商价格阶梯"
 
 #: company/serializers.py:195
 msgid "Default currency used for this supplier"
-msgstr "此供应商使用的默认货币"
+msgstr "此供应商使用的默认币种"
 
 #: company/serializers.py:236
 msgid "Company Name"
@@ -5679,11 +5679,11 @@ msgstr "此订单的总价"
 
 #: order/models.py:156 order/serializers.py:70
 msgid "Order Currency"
-msgstr "订单货币"
+msgstr "订单币种"
 
 #: order/models.py:159 order/serializers.py:71
 msgid "Currency for this order (leave blank to use company default)"
-msgstr "此订单的货币（留空以使用公司默认值）"
+msgstr "此订单的币种（留空以使用公司默认值）"
 
 #: order/models.py:416
 msgid "This order is locked and cannot be modified"
@@ -6017,7 +6017,7 @@ msgstr "已接收"
 
 #: order/models.py:2483
 msgid "Number of items received"
-msgstr "收到的物品数量"
+msgstr "已接收的物料数量"
 
 #: order/models.py:2491 stock/models.py:1388 stock/serializers.py:680
 #: stock/serializers.py:1058
@@ -6117,7 +6117,7 @@ msgstr "配送单号"
 
 #: order/models.py:2904
 msgid "Tracking Number"
-msgstr "跟踪单号"
+msgstr "物流单号"
 
 #: order/models.py:2905
 msgid "Shipment tracking information"
@@ -6383,7 +6383,7 @@ msgstr "根据供应商零件数据自动计算采购价格"
 
 #: order/serializers.py:720 stock/serializers.py:1068
 msgid "Purchase price currency"
-msgstr "购买价格货币"
+msgstr "购买价格币种"
 
 #: order/serializers.py:751
 msgid "Merge Items"
@@ -6502,7 +6502,7 @@ msgstr "已分配行"
 
 #: order/serializers.py:1452
 msgid "Sale price currency"
-msgstr "售出价格货币"
+msgstr "售出价格币种"
 
 #: order/serializers.py:1504
 msgid "Allocated Items"
@@ -6588,7 +6588,7 @@ msgstr "退货数量"
 
 #: order/serializers.py:2462
 msgid "Line price currency"
-msgstr "行价格货币"
+msgstr "行价格币种"
 
 #: order/serializers.py:2598
 msgid "Order cannot be cancelled"
@@ -8350,11 +8350,11 @@ msgstr "内置 InvenTree 常用 URL"
 
 #: plugin/builtin/integration/currency_exchange.py:22
 msgid "InvenTree Currency Exchange"
-msgstr "InvenTree 货币兑换"
+msgstr "InvenTree 汇率服务"
 
 #: plugin/builtin/integration/currency_exchange.py:23
 msgid "Default currency exchange integration"
-msgstr "默认货币兑换集成"
+msgstr "默认汇率集成"
 
 #: plugin/builtin/integration/machine_types.py:15
 msgid "InvenTree Machines"
@@ -8730,7 +8730,7 @@ msgstr "带有多个选项的设置"
 
 #: plugin/samples/integration/sample_currency_exchange.py:15
 msgid "Sample currency exchange plugin"
-msgstr "货币兑换插件示例"
+msgstr "汇率插件示例"
 
 #: plugin/samples/integration/sample_currency_exchange.py:18
 msgid "InvenTree Contributors"
@@ -8907,7 +8907,7 @@ msgstr "{part} 定价"
 
 #: pricing/models.py:714
 msgid "Currency used to cache pricing calculations"
-msgstr "用于缓存定价计算的货币"
+msgstr "用于缓存定价计算的币种"
 
 #: pricing/models.py:730
 msgid "Minimum BOM Cost"
@@ -9055,7 +9055,7 @@ msgstr "零件内部价格阶梯"
 
 #: pricing/serializers.py:40 pricing/serializers.py:61
 msgid "Currency for this price break"
-msgstr "此价格阶梯使用的货币"
+msgstr "此价格阶梯使用的币种"
 
 #: pricing/serializers.py:159
 msgid "Minimum Price"
@@ -9067,7 +9067,7 @@ msgstr "覆盖已计算的最低价格值"
 
 #: pricing/serializers.py:167
 msgid "Minimum price currency"
-msgstr "最低价格货币"
+msgstr "最低价格币种"
 
 #: pricing/serializers.py:174
 msgid "Maximum Price"
@@ -9079,7 +9079,7 @@ msgstr "覆盖已计算的最高价格值"
 
 #: pricing/serializers.py:182
 msgid "Maximum price currency"
-msgstr "最高价格货币"
+msgstr "最高价格币种"
 
 #: pricing/serializers.py:211
 msgid "Update"
@@ -9092,7 +9092,7 @@ msgstr "更新这个零件的价格"
 #: pricing/serializers.py:241
 #, python-brace-format
 msgid "Could not convert from provided currencies to {currency}"
-msgstr "无法将提供的货币换算为 {currency}"
+msgstr "无法将提供的币种换算为 {currency}"
 
 #: pricing/serializers.py:248
 msgid "Minimum price must not be greater than maximum price"
@@ -10118,7 +10118,7 @@ msgstr "此库存商品的购买价格，单位或包装"
 
 #: stock/serializers.py:686
 msgid "Purchase currency of this stock item"
-msgstr "购买此库存项的货币"
+msgstr "购买此库存项的币种"
 
 #: stock/serializers.py:720
 msgid "Enter number of stock items to serialize"
