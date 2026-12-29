@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# ruff: noqa: RUF001, RUF002, RUF003, D415
 """本地简体中文翻译工具：覆盖表（overrides.tsv）<-> PO 文件。
 
 背景与约定见同目录上一级的 README.md。
@@ -35,7 +36,10 @@ DEFAULT_BE_PO = REPO_ROOT / 'src/backend/InvenTree/locale/zh_Hans/LC_MESSAGES/dj
 
 HEADER = ['catalog', 'msgid', 'msgstr', 'note']
 CATALOG_ALIASES = {'frontend': 'frontend', 'backend': 'backend', 'both': 'both'}
-PO_PATHS = {'frontend': 'src/frontend/src/locales/zh_Hans/messages.po', 'backend': 'src/backend/InvenTree/locale/zh_Hans/LC_MESSAGES/django.po'}
+PO_PATHS = {
+    'frontend': 'src/frontend/src/locales/zh_Hans/messages.po',
+    'backend': 'src/backend/InvenTree/locale/zh_Hans/LC_MESSAGES/django.po',
+}
 
 # 占位符/富文本标签提取：
 #   Lingui / Python: {count}、{0}、{self} 等
@@ -53,6 +57,7 @@ _PO_UNESCAPE = {'n': '\n', 't': '\t', 'r': '\r', '"': '"', '\\': '\\'}
 # TSV helpers
 # --------------------------------------------------------------------------- #
 def tsv_unescape(value: str) -> str:
+    """还原 TSV 字段中的转义序列。"""
     if '\\' not in value:
         return value
     out: list[str] = []
@@ -71,8 +76,10 @@ def tsv_unescape(value: str) -> str:
 
 
 def tsv_escape(value: str) -> str:
+    """把字段中的换行、制表符、回车与反斜杠转义，便于写入单行 TSV。"""
     return (
-        value.replace('\\', '\\\\')
+        value
+        .replace('\\', '\\\\')
         .replace('\t', '\\t')
         .replace('\n', '\\n')
         .replace('\r', '\\r')
@@ -81,6 +88,8 @@ def tsv_escape(value: str) -> str:
 
 @dataclass
 class OverrideRow:
+    """覆盖表中的一行：源行号、目标目录、msgid、译文与备注。"""
+
     line: int
     catalog: str
     msgid: str
@@ -115,9 +124,7 @@ def load_overrides(path: Path) -> tuple[list[OverrideRow], list[str]]:
                     f'第 {lineno} 行：应为 4 列（catalog/msgid/msgstr/note），实际 {len(parts)} 列'
                 )
                 continue
-            catalog, msgid, msgstr, note = (
-                tsv_unescape(p) for p in parts  # noqa: PLW2901
-            )
+            catalog, msgid, msgstr, note = (tsv_unescape(p) for p in parts)
             rows.append(OverrideRow(lineno, catalog.strip(), msgid, msgstr, note))
     if not header_seen:
         errors.append(f'覆盖表为空或缺少表头：{path}')
@@ -127,7 +134,9 @@ def load_overrides(path: Path) -> tuple[list[OverrideRow], list[str]]:
 # --------------------------------------------------------------------------- #
 # PO helpers
 # --------------------------------------------------------------------------- #
-def load_po_entries(path: Path) -> tuple[dict[str, polib.POEntry], list[str], dict[str, str]]:
+def load_po_entries(
+    path: Path,
+) -> tuple[dict[str, polib.POEntry], list[str], dict[str, str]]:
     """用 polib 解析 PO；返回 (有效条目 msgid->entry, 重复 msgid, msgid->msgstr)。"""
     po = polib.pofile(str(path))
     entries: dict[str, polib.POEntry] = {}
@@ -144,6 +153,7 @@ def load_po_entries(path: Path) -> tuple[dict[str, polib.POEntry], list[str], di
 
 
 def placeholder_tokens(text: str) -> list[str]:
+    """提取文本中的占位符与富文本标签，并排序返回。"""
     tokens: list[str] = []
     tokens.extend(BRACE_RE.findall(text))
     tokens.extend(TAG_RE.findall(text))
@@ -172,7 +182,8 @@ def _po_unquote(text: str) -> str:
 
 def _po_quote(value: str) -> str:
     escaped = (
-        value.replace('\\', '\\\\')
+        value
+        .replace('\\', '\\\\')
         .replace('"', '\\"')
         .replace('\n', '\\n')
         .replace('\t', '\\t')
@@ -284,6 +295,8 @@ def patch_po_file(path: Path, updates: dict[str, str]) -> dict[str, int]:
 # --------------------------------------------------------------------------- #
 @dataclass
 class ValidationResult:
+    """覆盖表校验结果：数据行、错误、警告、可应用的更新与缺失 msgid。"""
+
     rows: list[OverrideRow] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
@@ -296,11 +309,8 @@ class ValidationResult:
     )
 
 
-def validate(
-    overrides_path: Path,
-    fe_po: Path,
-    be_po: Path,
-) -> ValidationResult:
+def validate(overrides_path: Path, fe_po: Path, be_po: Path) -> ValidationResult:
+    """校验覆盖表与前后端 PO：列格式、msgid 存在性、重复覆盖、占位符一致性。"""
     result = ValidationResult()
     rows, load_errors = load_overrides(overrides_path)
     result.errors.extend(load_errors)
@@ -401,6 +411,7 @@ def validate(
 # Commands
 # --------------------------------------------------------------------------- #
 def cmd_check(args: argparse.Namespace) -> int:
+    """执行 check 子命令：只校验并打印统计、警告与错误。"""
     res = validate(args.overrides, args.frontend_po, args.backend_po)
     print(f'覆盖表：{args.overrides}')
     print(f'数据行：{len(res.rows)} 条')
@@ -423,9 +434,12 @@ def cmd_check(args: argparse.Namespace) -> int:
 
 
 def cmd_apply(args: argparse.Namespace) -> int:
+    """执行 apply 子命令：把校验通过的覆盖表写入 PO 文件。"""
     res = validate(args.overrides, args.frontend_po, args.backend_po)
     if res.errors:
-        print(f'校验失败，共 {len(res.errors)} 个错误，未写入任何文件：', file=sys.stderr)
+        print(
+            f'校验失败，共 {len(res.errors)} 个错误，未写入任何文件：', file=sys.stderr
+        )
         for msg in res.errors:
             print(f'  - {msg}', file=sys.stderr)
         return 1
@@ -443,7 +457,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
             exit_code = 1
             continue
         if args.dry_run:
-            entries, _, msgstrs = load_po_entries(path)
+            _, _, msgstrs = load_po_entries(path)
             changed = [m for m, v in updates.items() if msgstrs.get(m) != v]
             print(f'  {catalog}: {len(updates)} 条覆盖，其中将修改 {len(changed)} 条')
             if args.verbose:
@@ -461,6 +475,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
 
 
 def cmd_export(args: argparse.Namespace) -> int:
+    """执行 export 子命令：从 PO 导出覆盖表格式 TSV。"""
     catalogs = ['frontend', 'backend'] if args.catalog == 'both' else [args.catalog]
     po_paths = {'frontend': args.frontend_po, 'backend': args.backend_po}
     wanted: set[str] | None = None
@@ -490,14 +505,12 @@ def cmd_export(args: argparse.Namespace) -> int:
             if wanted is not None:
                 seen_wanted.add(entry.msgid)
             out_lines.append(
-                '\t'.join(
-                    [
-                        catalog,
-                        tsv_escape(entry.msgid),
-                        tsv_escape(entry.msgstr),
-                        '',
-                    ]
-                )
+                '\t'.join([
+                    catalog,
+                    tsv_escape(entry.msgid),
+                    tsv_escape(entry.msgstr),
+                    '',
+                ])
             )
     if wanted is not None:
         missing = sorted(wanted - seen_wanted)
@@ -516,21 +529,22 @@ def cmd_export(args: argparse.Namespace) -> int:
 
 
 def cmd_stats(args: argparse.Namespace) -> int:
-    for catalog, path in (
-        ('frontend', args.frontend_po),
-        ('backend', args.backend_po),
-    ):
+    """执行 stats 子命令：统计前后端 PO 的已译/未译数量。"""
+    for catalog, path in (('frontend', args.frontend_po), ('backend', args.backend_po)):
         if not path.exists():
             print(f'{catalog}: PO 不存在：{path}')
             continue
         entries, _, _ = load_po_entries(path)
         total = len(entries)
         untranslated = sum(1 for e in entries.values() if not e.msgstr)
-        print(f'{catalog}: 共 {total} 条，已译 {total - untranslated}，未译 {untranslated}')
+        print(
+            f'{catalog}: 共 {total} 条，已译 {total - untranslated}，未译 {untranslated}'
+        )
     return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
+    """构建命令行解析器及 check/apply/export/stats 子命令。"""
     parser = argparse.ArgumentParser(
         description='本地 zh_Hans 翻译覆盖表 <-> PO 文件工具',
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -571,8 +585,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_apply = sub.add_parser('apply', help='把覆盖表写入 PO 文件')
     add_common(p_apply)
-    p_apply.add_argument('--dry-run', action='store_true', help='只报告将修改的条目，不写文件')
-    p_apply.add_argument('-v', '--verbose', action='store_true', help='输出每条变更/警告')
+    p_apply.add_argument(
+        '--dry-run', action='store_true', help='只报告将修改的条目，不写文件'
+    )
+    p_apply.add_argument(
+        '-v', '--verbose', action='store_true', help='输出每条变更/警告'
+    )
     p_apply.set_defaults(func=cmd_apply)
 
     p_export = sub.add_parser('export', help='从 PO 导出覆盖表格式 TSV')
@@ -584,8 +602,7 @@ def build_parser() -> argparse.ArgumentParser:
         '--untranslated', action='store_true', help='只导出 msgstr 为空的条目'
     )
     p_export.add_argument(
-        '--msgids-file',
-        help='只导出文件里列出的 msgid（每行一个，忽略空行和 # 注释）',
+        '--msgids-file', help='只导出文件里列出的 msgid（每行一个，忽略空行和 # 注释）'
     )
     p_export.add_argument('-o', '--output', default='-', help='输出文件（默认 stdout）')
     p_export.set_defaults(func=cmd_export)
@@ -599,6 +616,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """命令行入口：解析参数并调用对应子命令。"""
     parser = build_parser()
     args = parser.parse_args(argv)
     return args.func(args)

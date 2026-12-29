@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""把译文优化提案 JSON（reviews/translation-proposals-*.json）生成为可批注的
-translation_review.html（自包含审阅页）。
+# ruff: noqa: RUF001, RUF002, D415
+"""把译文优化提案 JSON 生成为可批注的 translation_review.html（自包含审阅页）。
 
 用法：
   python localization/zh_Hans/tools/build_translation_review.py
@@ -23,7 +23,7 @@ DEFAULT_PROPOSALS = (
 )
 DEFAULT_HTML = LOCALIZATION_DIR / 'translation_review.html'
 
-TEMPLATE = r'''<!doctype html>
+TEMPLATE = r"""<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -503,14 +503,19 @@ TEMPLATE = r'''<!doctype html>
 </script>
 </body>
 </html>
-'''
+"""
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description='translation-proposals JSON -> translation_review.html')
+    """命令行入口：读取提案 JSON，生成译文审阅单文件 HTML。"""
+    parser = argparse.ArgumentParser(
+        description='translation-proposals JSON -> translation_review.html'
+    )
     parser.add_argument('--proposals', type=Path, default=DEFAULT_PROPOSALS)
     parser.add_argument('-o', '--output', type=Path, default=DEFAULT_HTML)
-    parser.add_argument('--title', default='InvenTree 简体中文译文待确认项（2026-12-25）')
+    parser.add_argument(
+        '--title', default='InvenTree 简体中文译文待确认项（2026-12-25）'
+    )
     args = parser.parse_args(argv)
 
     data = json.loads(args.proposals.read_text(encoding='utf-8'))
@@ -527,7 +532,8 @@ def main(argv: list[str] | None = None) -> int:
     }
     data_json = json.dumps(payload, ensure_ascii=False).replace('</', '<\\/')
     html = (
-        TEMPLATE.replace('__TITLE__', args.title)
+        TEMPLATE
+        .replace('__TITLE__', args.title)
         .replace('__COUNT__', str(len(entries)))
         .replace('__VERSION__', version)
         .replace('__GENERATED_AT__', datetime.now().strftime('%Y-%m-%d %H:%M'))

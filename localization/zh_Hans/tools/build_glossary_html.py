@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# ruff: noqa: RUF001, RUF002, RUF003, D415
 """把 glossary.tsv 生成为可批注、可导出审阅结果的单文件 glossary.html。
 
 用法：
@@ -31,7 +32,7 @@ COLUMNS = [
     'change_note',
 ]
 
-TEMPLATE = r'''<!doctype html>
+TEMPLATE = r"""<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -809,10 +810,11 @@ TEMPLATE = r'''<!doctype html>
 </script>
 </body>
 </html>
-'''
+"""
 
 
 def load_tsv(path: Path) -> list[dict[str, str]]:
+    """读取 glossary.tsv 并返回术语字典列表。"""
     lines = path.read_text(encoding='utf-8').splitlines()
     header: list[str] | None = None
     terms: list[dict[str, str]] = []
@@ -823,17 +825,23 @@ def load_tsv(path: Path) -> list[dict[str, str]]:
         if header is None:
             header = parts
             if header != COLUMNS:
-                raise SystemExit(f'{path}:{lineno}: 表头应为 {COLUMNS}，实际为 {header}')
+                raise SystemExit(
+                    f'{path}:{lineno}: 表头应为 {COLUMNS}，实际为 {header}'
+                )
             continue
+        # 行尾为空的 change_note 列可省略（避免行尾制表符被 pre-commit 清除）
+        if len(parts) == len(COLUMNS) - 1:
+            parts.append('')
         if len(parts) != len(COLUMNS):
             raise SystemExit(f'{path}:{lineno}: 列数 {len(parts)} != {len(COLUMNS)}')
-        terms.append(dict(zip(COLUMNS, parts)))
+        terms.append(dict(zip(COLUMNS, parts, strict=True)))
     if header is None:
         raise SystemExit(f'{path}: 空文件')
     return terms
 
 
 def load_review(path: Path) -> dict:
+    """读取审阅导出 JSON 并校验其包含 items 字段。"""
     data = json.loads(path.read_text(encoding='utf-8'))
     if not isinstance(data, dict) or 'items' not in data:
         raise SystemExit(f'{path}: 不是有效的审阅导出 JSON（缺少 items）')
@@ -849,7 +857,11 @@ def enrich_with_prior(terms: list[dict[str, str]], review: dict | None) -> dict:
             t['review_reason'] = ''
         return {'used': False}
 
-    prior_items = {it['id']: it for it in review.get('items', []) if isinstance(it, dict) and it.get('id')}
+    prior_items = {
+        it['id']: it
+        for it in review.get('items', [])
+        if isinstance(it, dict) and it.get('id')
+    }
     for t in terms:
         p = prior_items.get(t['id'])
         if p is None:
@@ -901,7 +913,10 @@ def enrich_with_prior(terms: list[dict[str, str]], review: dict | None) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description='glossary.tsv -> glossary.html（自包含审阅页）')
+    """命令行入口：读取术语表与可选审阅 JSON，生成单文件 HTML。"""
+    parser = argparse.ArgumentParser(
+        description='glossary.tsv -> glossary.html（自包含审阅页）'
+    )
     parser.add_argument('--tsv', type=Path, default=DEFAULT_TSV)
     parser.add_argument('-o', '--output', type=Path, default=DEFAULT_HTML)
     parser.add_argument(
@@ -926,7 +941,8 @@ def main(argv: list[str] | None = None) -> int:
     }
     data_json = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
     html = (
-        TEMPLATE.replace('__TITLE__', args.title)
+        TEMPLATE
+        .replace('__TITLE__', args.title)
         .replace('__BRANCH__', args.branch)
         .replace('__COUNT__', str(len(terms)))
         .replace('__VERSION__', version)
